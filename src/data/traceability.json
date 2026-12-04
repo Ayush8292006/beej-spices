@@ -1,0 +1,77 @@
+{
+  "steps": [
+    {
+      "step": "01",
+      "title": "Farm Sourcing",
+      "subtitle": "Direct & near-direct farm ties",
+      "description": "We work directly with farming families across Kota, Nagaur, Meghalaya, Sikkim, and South India—cutting out opaque mandi layers so value stays in the village.",
+      "icon": "seed"
+    },
+    {
+      "step": "02",
+      "title": "Farmer Training",
+      "subtitle": "IPM & natural inputs",
+      "description": "Before sowing, our field team supports farmers with Integrated Pest Management (IPM), bio-fertiliser preparation, soil health care, and access to government schemes.",
+      "icon": "hands"
+    },
+    {
+      "step": "03",
+      "title": "Minimal Processing",
+      "subtitle": "Arandkhera Village, Kota",
+      "description": "Harvested lots arrive at our own facility in Arandkhera, Kota—cleaned, graded, and cool-milled gently to protect natural volatile oils and create rural jobs.",
+      "icon": "grain"
+    },
+    {
+      "step": "04",
+      "title": "Quality Checks",
+      "subtitle": "Zero artificial dyes",
+      "description": "Every batch undergoes visual sorting, moisture verification, and purity checks—zero artificial colours, zero synthetic flavours, zero fillers.",
+      "icon": "leaf"
+    },
+    {
+      "step": "05",
+      "title": "Thoughtful Packaging",
+      "subtitle": "Sealed fresh for kitchens",
+      "description": "Packed into airtight kraft pouches and food-grade jars with batch codes so you can trace your spice back to its harvest story.",
+      "icon": "sprout"
+    }
+  ],
+  "demoBatches": [
+    {
+      "batchCode": "BJ-KOTA-2604",
+      "product": "Kota Coriander Whole & Powder",
+      "region": "Hadoti Belt, Kota, Rajasthan",
+      "harvestWindow": "March 2026 Rabi Harvest",
+      "processedAt": "Beej Facility, Arandkhera Village, Kota",
+      "qualityNotes": "Moisture 7.8% • Zero added colour • IPM-guided cultivation",
+      "farmerGroup": "Arandkhera–Sangod Partner Farmers (18 families)"
+    },
+    {
+      "batchCode": "BJ-CUM-2605",
+      "product": "Rajasthan Pesticide-Free Cumin (Jeera)",
+      "region": "Western Rajasthan Cumin Belt",
+      "harvestWindow": "March 2026 Harvest",
+      "processedAt": "Beej Facility, Arandkhera Village, Kota",
+      "qualityNotes": "99.5% machine-cleaned purity • High volatile oil retention",
+      "farmerGroup": "Rajasthan Dryland Grower Collective"
+    },
+    {
+      "batchCode": "BJ-LAK-2603",
+      "product": "Lakadong Haldi (Turmeric Powder)",
+      "region": "West Jaintia Hills, Meghalaya",
+      "harvestWindow": "February 2026 Harvest",
+      "processedAt": "Cool-milled & packed at Arandkhera, Kota",
+      "qualityNotes": "Naturally rich curcumin • Zero lead chromate or synthetic dye",
+      "farmerGroup": "Jaintia Hills Turmeric Growers"
+    },
+    {
+      "batchCode": "BJ-NGR-2602",
+      "product": "Nagaur Fenugreek Seeds (Maythi)",
+      "region": "Nagaur District, Rajasthan",
+      "harvestWindow": "February 2026 Harvest",
+      "processedAt": "Cleaned & graded at Arandkhera, Kota",
+      "qualityNotes": "Uniform bold seed grade • Zero chemical polish",
+      "farmerGroup": "Nagaur Partner Growers"
+    }
+  ]
+}

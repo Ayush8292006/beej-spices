@@ -1,0 +1,298 @@
+[
+  {
+    "id": "retail-partnership",
+    "slug": "retail-partnership",
+    "number": "01",
+    "title": "Retail Partnership",
+    "shortDesc": "Stock Beej Spices on your existing grocery, organic, or gourmet shelves.",
+    "heroEyebrow": "RETAIL SHELF PARTNER",
+    "heroHeadline": "Bring traceable farm-to-kitchen spices to your neighbourhood shoppers.",
+    "heroSubtext": "Designed for supermarkets, organic stores, gourmet food boutiques, and modern kirana outlets looking for high-repeat, honest Indian pantry staples.",
+    "image": null,
+    "imageLabel": "Retail Shelf Display — Image coming soon",
+    "whoItIsFor": [
+      "Modern supermarkets and organic food stores",
+      "Gourmet & speciality dry-fruit / pantry boutiques",
+      "Neighbourhood retail stores in Tier-1 & Tier-2 cities"
+    ],
+    "benefits": [
+      "High-repeat everyday staples (Spices, Super Seeds, Honey & Healthy Snacks)",
+      "Attractive kraft pouch & clear jar shelf presence with QR traceability",
+      "Low minimum order quantities with steady replenishment from Kota",
+      "In-store shelf talkers, tasting kits, and marketing collateral support"
+    ],
+    "howItWorks": [
+      { "step": "01", "title": "Submit Store Details", "desc": "Share your store location, city, and current customer profile." },
+      { "step": "02", "title": "Sample Kit & Margin Sheet", "desc": "Review our curated retail starter assortment and trade margins." },
+      { "step": "03", "title": "Display Setup", "desc": "Receive branded shelf strips, display stands, and initial stock." },
+      { "step": "04", "title": "Ongoing Replenishment", "desc": "Fast restocking and seasonal festive gift hampers." }
+    ],
+    "requirements": {
+      "estimatedInvestment": "₹25,000 – ₹75,000 initial stock (Editable placeholder)",
+      "spaceRequired": "Dedicated 4 ft – 8 ft retail shelf or gondola bay",
+      "supportProvided": "POS display kit, staff tasting training, QR batch cards"
+    },
+    "faqs": [
+      {
+        "q": "What is the minimum order quantity for retail partners?",
+        "a": "Starter assortments begin with flexible mixed-case cartons across fast-moving spices, super seeds, and honey. Exact MOQ and margins are shared on enquiry."
+      },
+      {
+        "q": "Can we start with selected categories like Super Seeds or Whole Spices?",
+        "a": "Yes. You can curate an assortment tailored to your store's footfall and expand as demand grows."
+      }
+    ]
+  },
+  {
+    "id": "mini-store",
+    "slug": "mini-store",
+    "number": "02",
+    "title": "Mini Store",
+    "shortDesc": "Launch a compact, budget-led Beej Spices format in high-footfall markets.",
+    "heroEyebrow": "COMPACT BRAND FORMAT",
+    "heroHeadline": "Start your own Beej Mini Store with focused capital and fast setup.",
+    "heroSubtext": "A compact kiosk or 120–250 sq. ft. neighbourhood outlet built around our highest-velocity traceable spices, super seeds, and dry fruits.",
+    "image": null,
+    "imageLabel": "Beej Mini Store Kiosk — Image coming soon",
+    "whoItIsFor": [
+      "First-time food retail entrepreneurs",
+      "High-street, residential society market, or highway stopover operators",
+      "Existing business owners adding a dedicated clean-food counter"
+    ],
+    "benefits": [
+      "Compact footprint with modular wooden display fixtures",
+      "Curated high-velocity SKU mix keeping inventory lean",
+      "Brand launch support, staff orientation, and digital store listing",
+      "Zero middlemen—direct supply from Beej's Kota facility"
+    ],
+    "howItWorks": [
+      { "step": "01", "title": "Site & City Evaluation", "desc": "Share your proposed shop or kiosk dimensions and catchment area." },
+      { "step": "02", "title": "Format Blueprint", "desc": "Receive fixture guidelines, SKU planogram, and investment breakdown." },
+      { "step": "03", "title": "Fit-Out & Stocking", "desc": "Complete modular branding and receive opening inventory." },
+      { "step": "04", "title": "Launch & Reorder", "desc": "Go live with local launch creatives and scheduled restocks." }
+    ],
+    "requirements": {
+      "estimatedInvestment": "₹3.5L – ₹6L all-in estimate (Editable placeholder)",
+      "spaceRequired": "120 – 250 sq. ft. or high-footfall mall/society kiosk",
+      "supportProvided": "Design layout, opening stock curation, billing & merchandising guide"
+    },
+    "faqs": [
+      {
+        "q": "Is prior retail experience required for a Mini Store?",
+        "a": "Not mandatory—our team guides you through store layout, product stories, and daily operations."
+      },
+      {
+        "q": "How long does setup take after approval?",
+        "a": "Typically 3 to 5 weeks from site sign-off to opening day, depending on local fit-out readiness."
+      }
+    ]
+  },
+  {
+    "id": "exclusive-franchise",
+    "slug": "exclusive-franchise",
+    "number": "03",
+    "title": "Exclusive Franchise",
+    "shortDesc": "Own a full-experience flagship Beej Spices store inspired by our Gurugram store.",
+    "heroEyebrow": "FLAGSHIP FRANCHISE",
+    "heroHeadline": "Build a landmark Beej Spices destination in your city.",
+    "heroSubtext": "A complete branded store experience featuring our full spice library, aroma tasting bar, gifting wall, and farmer traceability storytelling.",
+    "image": null,
+    "imageLabel": "Flagship Beej Store Interior — Image coming soon",
+    "whoItIsFor": [
+      "Experienced retail investors and multi-unit franchise operators",
+      "Entrepreneurs in prime high-street or lifestyle mall locations",
+      "Partners wanting exclusive city/zone retail rights"
+    ],
+    "benefits": [
+      "Full product catalog including spices, super seeds, honey, teas, nuts & festive gifts",
+      "Store architecture & sensory spice-bar design inspired by our NH-48 Gurugram flagship",
+      "Territory protection terms and B2B/corporate gifting lead sharing",
+      "Dedicated onboarding, store launch campaign, and operations playbook"
+    ],
+    "howItWorks": [
+      { "step": "01", "title": "Application & Territory Check", "desc": "Discuss your city, retail background, and target high-street location." },
+      { "step": "02", "title": "Flagship Walkthrough", "desc": "Visit our Sector 31, Gurugram store and review unit economics." },
+      { "step": "03", "title": "Store Design & Training", "desc": "Architect-led interior setup and staff product mastery." },
+      { "step": "04", "title": "Grand Opening", "desc": "Co-branded regional launch and continuous supply chain support." }
+    ],
+    "requirements": {
+      "estimatedInvestment": "₹12L – ₹22L depending on city & size (Editable placeholder)",
+      "spaceRequired": "400 – 800 sq. ft. ground-floor high-street frontage",
+      "supportProvided": "End-to-end store design, launch marketing, direct factory supply"
+    },
+    "faqs": [
+      {
+        "q": "Do exclusive franchisees get territory exclusivity?",
+        "a": "Territory protection radius is defined mutually in the franchise agreement based on city population and catchment."
+      },
+      {
+        "q": "Can flagship stores also service local HoReCa & gifting orders?",
+        "a": "Yes, flagship partners can supply corporate gifting and local boutique restaurants under agreed terms."
+      }
+    ]
+  },
+  {
+    "id": "multi-brand-store",
+    "slug": "multi-brand-store",
+    "number": "04",
+    "title": "Multi-Brand Store",
+    "shortDesc": "Anchor a curated natural & regional food store with Beej Spices as a core range.",
+    "heroEyebrow": "SHOP-IN-SHOP & CURATED RETAIL",
+    "heroHeadline": "Create a dedicated Beej zone inside your multi-brand food store.",
+    "heroSubtext": "Ideal for organic markets, farm-direct co-ops, and curated wellness stores seeking an authentic spice & dry-fruit anchor brand.",
+    "image": null,
+    "imageLabel": "Multi-Brand Store Corner — Image coming soon",
+    "whoItIsFor": [
+      "Organic & natural grocery chains",
+      "Specialty health food & millet/cold-pressed oil stores",
+      "Lifestyle farm-to-table retail spaces"
+    ],
+    "benefits": [
+      "Custom shop-in-shop wooden bay branding that elevates store aesthetics",
+      "Cross-category basket builder: spices + honey + super seeds + snacks",
+      "Co-branded tasting events and digital store locator listing",
+      "Flexible reorder cadence matched to your store inventory cycle"
+    ],
+    "howItWorks": [
+      { "step": "01", "title": "Store Profile Review", "desc": "Share your existing brand mix and available wall/bay space." },
+      { "step": "02", "title": "Shop-in-Shop Proposal", "desc": "Receive a tailored assortment and branded bay visual." },
+      { "step": "03", "title": "Installation & Dispatch", "desc": "Quick modular display setup and stock arrival." },
+      { "step": "04", "title": "Co-Marketing", "desc": "Listed on Beej Store Locator with local customer campaigns." }
+    ],
+    "requirements": {
+      "estimatedInvestment": "₹60,000 – ₹1.5L stock + display bay (Editable placeholder)",
+      "spaceRequired": "Dedicated 30 – 80 sq. ft. brand corner",
+      "supportProvided": "Custom display bay, sampling jars, store locator feature"
+    },
+    "faqs": [
+      {
+        "q": "How is a Multi-Brand Store different from a Retail Partnership?",
+        "a": "Multi-Brand Store partners host a dedicated branded Beej shop-in-shop corner with wider assortment depth and co-marketing, whereas Retail Partnership starts with standard shelf placement."
+      }
+    ]
+  },
+  {
+    "id": "distributorship",
+    "slug": "distributorship",
+    "number": "05",
+    "title": "Distributorship",
+    "shortDesc": "Partner as an authorized regional distributor supplying retail & HoReCa.",
+    "heroEyebrow": "REGIONAL DISTRIBUTION",
+    "heroHeadline": "Scale Beej Spices across supermarkets and kitchens in your territory.",
+    "heroSubtext": "We partner with reliable FMCG and food-service distributors who combine strong local retailer relationships with commitment to clean food.",
+    "image": null,
+    "imageLabel": "Regional Distribution Network — Image coming soon",
+    "whoItIsFor": [
+      "Established FMCG, grocery, and gourmet food distributors",
+      "HoReCa & institutional food-supply networks",
+      "Regional trade partners across North, West, South & East India"
+    ],
+    "benefits": [
+      "Direct-from-Kota supply with competitive distributor margins",
+      "Growing brand pull across retail, quick commerce, and D2C",
+      "Both consumer packs (25g–500g) and HoReCa bulk SKUs",
+      "Sales enablement, retailer schemes, and territory alignment"
+    ],
+    "howItWorks": [
+      { "step": "01", "title": "Territory Enquiry", "desc": "Share your district coverage, current fleet, and active retailer count." },
+      { "step": "02", "title": "Commercial Discussion", "desc": "Align on territory scope, slab pricing, and credit/dispatch norms." },
+      { "step": "03", "title": "Initial Dispatch", "desc": "First consignment shipped directly from Arandkhera, Kota." },
+      { "step": "04", "title": "Market Expansion", "desc": "Joint retail drives and HoReCa onboarding in your region." }
+    ],
+    "requirements": {
+      "estimatedInvestment": "₹3L – ₹8L working capital / opening stock (Editable placeholder)",
+      "spaceRequired": "Clean, dry, pest-free warehouse storage (300+ sq. ft.)",
+      "supportProvided": "Product catalogue, margin slabs, retail POS kits"
+    },
+    "faqs": [
+      {
+        "q": "Which regions are currently open for distributorship?",
+        "a": "We are actively expanding beyond Gurugram, Manesar, Rewari, and Kota into key metros and Tier-1/Tier-2 hubs across India."
+      }
+    ]
+  },
+  {
+    "id": "private-label-manufacturing",
+    "slug": "private-label-manufacturing",
+    "number": "06",
+    "title": "Private Label & Manufacturing",
+    "shortDesc": "Contract cleaning, grading, grinding, blending & custom packing at our Kota plant.",
+    "heroEyebrow": "PRIVATE LABEL & B2B MANUFACTURING",
+    "heroHeadline": "Build your own traceable food & spice brand with our Kota facility.",
+    "heroSubtext": "From farm-linked raw procurement in Rajasthan to low-temperature grinding, custom masala blending, and retail pouch/jar packaging under your label.",
+    "image": null,
+    "imageLabel": "Arandkhera Processing & Packaging — Image coming soon",
+    "whoItIsFor": [
+      "D2C food & clean-label startups launching spice or superfood lines",
+      "Supermarket private-label programs",
+      "Export houses, hotel groups, and cloud kitchen chains needing custom blends"
+    ],
+    "benefits": [
+      "End-to-end capabilities: Cleaning, Grading, Grinding, Blending, Packing & QC",
+      "Access to Beej's farmer-linked sourcing network in Kota, Nagaur & beyond",
+      "Flexible packaging formats: kraft stand-up pouches, PET/glass jars, bulk sacks",
+      "Strict batch hygiene and zero-adulteration processing standards"
+    ],
+    "howItWorks": [
+      { "step": "01", "title": "Share Specifications", "desc": "Tell us your target SKUs, blend profile, pack weights, and monthly volume." },
+      { "step": "02", "title": "Sample Trials & Costing", "desc": "We prepare lab/kitchen samples and commercial MOQ quotes." },
+      { "step": "03", "title": "Packaging & Compliance", "desc": "Finalize pouch/jar artwork and FSSAI labelling requirements." },
+      { "step": "04", "title": "Production & Dispatch", "desc": "Scheduled manufacturing runs with quality check sign-off." }
+    ],
+    "requirements": {
+      "estimatedInvestment": "Custom MOQ & commercial terms on enquiry (Editable placeholder)",
+      "spaceRequired": "N/A — manufactured and packed at Arandkhera, Kota",
+      "supportProvided": "Sourcing, formulation trials, custom packing, batch QC documentation"
+    },
+    "faqs": [
+      {
+        "q": "What are the minimum order quantities for private labelling?",
+        "a": "MOQs depend on whether you use stock pouch/jar sizes or custom printed cylinders. Share your target SKU list via the form for exact quotes."
+      },
+      {
+        "q": "Can you create custom masala blends?",
+        "a": "Yes—our team works with chefs and food brands to standardize proprietary spice blends with repeatable aroma and colour."
+      }
+    ]
+  },
+  {
+    "id": "international-partnership",
+    "slug": "international-partnership",
+    "number": "07",
+    "title": "International Partnership",
+    "shortDesc": "Bring Indian farm-traceable spices to international retail & food service.",
+    "heroEyebrow": "GLOBAL PARTNERSHIPS",
+    "heroHeadline": "Indian Roots. Global Ambitions.",
+    "heroSubtext": "We welcome enquiries from international importers, ethnic & gourmet grocery chains, distributors, and franchise entrepreneurs worldwide.",
+    "image": null,
+    "imageLabel": "Global Export & Partnerships — Image coming soon",
+    "whoItIsFor": [
+      "International specialty & South Asian grocery importers",
+      "Global hospitality groups and Indian restaurant chains abroad",
+      "Overseas franchise & distribution entrepreneurs"
+    ],
+    "benefits": [
+      "Export-grade single-origin Indian spices processed with strict quality focus",
+      "Clean traceable narrative that resonates with global conscious consumers",
+      "Retail-ready consumer packs plus food-service bulk formats",
+      "Support with country-specific labelling & export documentation (subject to destination regulations)"
+    ],
+    "howItWorks": [
+      { "step": "01", "title": "Country & Channel Brief", "desc": "Share your target country, import licence readiness, and preferred SKUs." },
+      { "step": "02", "title": "Export Catalogue & Compliance", "desc": "Review FOB/CIF options and destination phytosanitary/labelling norms." },
+      { "step": "03", "title": "Sample Shipment", "desc": "Evaluate aroma, moisture, and packaging quality firsthand." },
+      { "step": "04", "title": "Commercial Launch", "desc": "Establish recurring container or air-freight supply schedules." }
+    ],
+    "requirements": {
+      "estimatedInvestment": "Country-specific import & distribution terms on enquiry",
+      "spaceRequired": "Compliant destination warehousing",
+      "supportProvided": "Export packing, batch documentation, brand launch assets"
+    },
+    "faqs": [
+      {
+        "q": "Which countries can Beej Spices ship to?",
+        "a": "Availability and partnerships are subject to each country's food import regulations. We welcome enquiries from North America, Europe, Middle East, UK, and APAC."
+      }
+    ]
+  }
+]

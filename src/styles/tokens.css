@@ -1,0 +1,28 @@
+:root {
+  /* Core Brand Palette */
+  --bg-ivory: #FAF7EF;
+  --bg-ivory-warm: #F3EDE0;
+  --color-forest: #203D2B;
+  --color-deep-green: #172E21;
+  --color-gold: #C49B50;
+
+  /* Earth Accents */
+  --color-terracotta: #A8442C;
+  --color-turmeric: #D7A128;
+  --color-soil: #73543A;
+  --color-sage: #7D8051;
+  --color-heart-red: #C81E1E;
+
+  /* Accessible Neutrals */
+  --color-ink: #1D241E;
+  --color-ink-muted: #4B554C;
+  --border-earth: rgba(32, 61, 43, 0.12);
+
+  /* Typography */
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-card: 14px;
+  --radius-panel: 16px;
+}

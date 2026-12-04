@@ -1,0 +1,83 @@
+[
+  {
+    "id": "whole-spices",
+    "slug": "whole-spices",
+    "name": "Whole Spices",
+    "description": "Sun-dried whole seeds, pods, barks, and aromatics with intact essential oils.",
+    "image": "/optimized/1-39-46-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.46 PM (2).jpeg",
+    "alt": "Beej Whole Spices — Coriander Whole Dhania kraft pouch"
+  },
+  {
+    "id": "ground-spices",
+    "slug": "ground-spices",
+    "name": "Ground Spices",
+    "description": "Cool-milled powders with zero synthetic dyes, fillers, or preservatives.",
+    "image": "/optimized/1-39-52-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.52 PM.jpeg",
+    "alt": "Beej Ground Spices — Lakadong Haldi turmeric powder pouch"
+  },
+  {
+    "id": "blended-masalas",
+    "slug": "blended-masalas",
+    "name": "Blended Masalas",
+    "description": "Balanced homestyle spice blends crafted from whole traceable aromatics.",
+    "image": "/optimized/1-39-53-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.53 PM (1).jpeg",
+    "alt": "Beej Blended Masalas — Garam Masala kraft pouch"
+  },
+  {
+    "id": "super-seeds",
+    "slug": "super-seeds",
+    "name": "Super Seeds",
+    "description": "Nutrient-dense pumpkin, chia, flax, muskmelon, and poppy seeds.",
+    "image": "/optimized/1-39-46-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.46 PM (1).jpeg",
+    "alt": "Beej Super Seeds — Chia Seeds 200g jar and bowl"
+  },
+  {
+    "id": "herbs-botanicals",
+    "slug": "herbs-botanicals",
+    "name": "Herbs & Botanicals",
+    "description": "Rare culinary botanicals including Pathar Ka Phool and whole Star Anise.",
+    "image": "/optimized/1-39-46-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.46 PM.jpeg",
+    "alt": "Beej Herbs & Botanicals — Pathar K Phool 50g kraft pouch"
+  },
+  {
+    "id": "honey-naturals",
+    "slug": "honey-naturals",
+    "name": "Honey & Naturals",
+    "description": "Pure natural honey and Assam dust-free tea sourced with integrity.",
+    "image": "/optimized/1-39-44-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.44 PM (1).jpeg",
+    "alt": "Beej Honey & Naturals — Natural Honey 500g glass jar"
+  },
+  {
+    "id": "healthy-snacks",
+    "slug": "healthy-snacks",
+    "name": "Healthy Snacks",
+    "description": "Wholesome Nutrimix, roasted chana, almonds, walnuts, kismis, and figs.",
+    "image": "/optimized/1-39-47-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.47 PM.jpeg",
+    "alt": "Beej Healthy Snacks — Nutrimix jar with nuts and seeds"
+  },
+  {
+    "id": "gift-collections",
+    "slug": "gift-collections",
+    "name": "Gift Collections",
+    "description": "Curated traceable spice gift boxes for weddings, festivals, and corporate gifting.",
+    "image": "/optimized/1-39-49-pm-3.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.49 PM (3).jpeg",
+    "alt": "Beej Gift Collections — Green Cardamom & Natural Honey"
+  },
+  {
+    "id": "horeca-bulk",
+    "slug": "horeca-bulk",
+    "name": "HoReCa & Bulk",
+    "description": "Consistent commercial packs for hotels, restaurants, cloud kitchens, and food makers.",
+    "image": "/optimized/1-39-48-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.48 PM (1).jpeg",
+    "alt": "Beej HoReCa & Bulk — Garam Masala & Red Chilli Powder"
+  }
+]

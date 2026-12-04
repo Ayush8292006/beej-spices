@@ -1,257 +1,432 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, ShoppingBag, ArrowUpRight, MapPin } from 'lucide-react';
-import { siteConfig } from '../data/siteConfig';
-import { BrandWordmark } from './BrandMark';
+import {
+  Search,
+  User,
+  ShoppingBag,
+  Menu,
+  X,
+  ChevronDown,
+  ArrowRight,
+  Globe,
+} from 'lucide-react';
+import { siteConfig } from '../config/site.config';
+import { BrandLogo } from './BrandLogo';
 import { useCart } from '../context/CartContext';
+import partnershipsData from '../data/partnerships.json';
+import productsData from '../data/products.json';
+import { getPublishedProducts, getDefaultVariant, formatINR } from '../utils/ecommerce';
 
-export function Navbar({ introDone = true }) {
+export function Navbar() {
   const location = useLocation();
   const navigate = useNavigate();
-  const { totalCount, setIsCartOpen } = useCart();
+  const { totalCount, setIsCartOpen, lang, setLang } = useCart();
 
-  const [scrolled, setScrolled] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [activeHash, setActiveHash] = useState('');
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [partnerMenuOpen, setPartnerMenuOpen] = useState(false);
+  const [mobilePartnerOpen, setMobilePartnerOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
 
-  const isHome = location.pathname === '/';
-  const hasDarkHero =
-    isHome ||
-    location.pathname === '/our-story' ||
-    location.pathname === '/business' ||
-    location.pathname === '/stores' ||
-    location.pathname === '/contact';
-  const isTransparent = hasDarkHero && !scrolled && !mobileMenuOpen;
+  const dropdownRef = useRef(null);
+  const searchInputRef = useRef(null);
+
+  const publishedProducts = useMemo(() => getPublishedProducts(productsData), []);
+
+  const searchSuggestions = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return publishedProducts.slice(0, 4);
+    return publishedProducts
+      .filter(
+        (p) =>
+          p.name.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.origin.toLowerCase().includes(q)
+      )
+      .slice(0, 6);
+  }, [searchQuery, publishedProducts]);
 
   useEffect(() => {
-    const onScroll = () => {
-      setScrolled(window.scrollY > 40);
-
-      // Track Farm to Kitchen active section on home
-      if (location.pathname === '/') {
-        const ftk = document.getElementById('farm-to-kitchen');
-        if (ftk) {
-          const rect = ftk.getBoundingClientRect();
-          if (rect.top <= 160 && rect.bottom >= 160) {
-            setActiveHash('#farm-to-kitchen');
-          } else {
-            setActiveHash('');
-          }
-        }
-      }
-    };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+    setMobileOpen(false);
+    setPartnerMenuOpen(false);
+    setSearchOpen(false);
   }, [location.pathname]);
 
   useEffect(() => {
-    setMobileMenuOpen(false);
-  }, [location.pathname, location.hash]);
+    const handleKey = (e) => {
+      if (e.key === 'Escape') {
+        setPartnerMenuOpen(false);
+        setSearchOpen(false);
+        setMobileOpen(false);
+      }
+    };
+    const handleOutside = (e) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setPartnerMenuOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKey);
+    document.addEventListener('mousedown', handleOutside);
+    return () => {
+      window.removeEventListener('keydown', handleKey);
+      document.removeEventListener('mousedown', handleOutside);
+    };
+  }, []);
 
   useEffect(() => {
-    if (mobileMenuOpen) {
-      document.body.classList.add('scroll-locked');
-    } else {
-      document.body.classList.remove('scroll-locked');
+    if (searchOpen) {
+      setTimeout(() => searchInputRef.current?.focus(), 50);
     }
-    return () => document.body.classList.remove('scroll-locked');
-  }, [mobileMenuOpen]);
+  }, [searchOpen]);
 
-  const handleNavClick = (e, to) => {
-    if (to === '/#farm-to-kitchen') {
-      e.preventDefault();
-      setMobileMenuOpen(false);
-      if (location.pathname === '/') {
-        document.getElementById('farm-to-kitchen')?.scrollIntoView({ behavior: 'smooth' });
-      } else {
-        navigate('/#farm-to-kitchen');
-      }
-    }
-  };
-
-  const isActiveLink = (to) => {
-    if (to === '/#farm-to-kitchen') {
-      return location.pathname === '/' && activeHash === '#farm-to-kitchen';
-    }
-    return location.pathname === to;
+  const handleSearchSubmit = (e) => {
+    e.preventDefault();
+    const q = searchQuery.trim();
+    setSearchOpen(false);
+    navigate(q ? `/shop?q=${encodeURIComponent(q)}` : '/shop');
   };
 
   return (
-    <header className="fixed top-0 inset-x-0 z-50">
-      {/* Announcement Bar: Turmeric Gold on Soil Dark */}
-      <div className="bg-soil text-turmeric border-b border-turmeric/20">
-        <div className="max-w-7xl mx-auto px-4 py-2 text-center text-[11px] sm:text-xs font-medium tracking-wide truncate">
-          {siteConfig.announcement}
+    <header className="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-forest/12">
+      {/* Top Announcement Bar */}
+      <div className="bg-forest text-ivory text-center px-4 py-2 text-[11px] sm:text-xs font-medium tracking-[0.12em] uppercase">
+        {lang === 'hi'
+          ? 'भारतीय खेतों से दुनिया भर की रसोइयों तक'
+          : siteConfig.announcement}
+      </div>
+
+      {/* Main Slim Navigation Bar */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[70px] flex items-center justify-between gap-3">
+        {/* Left: Official Brand Logo */}
+        <Link
+          to="/"
+          aria-label="Beej Spices Home"
+          className="shrink-0 rounded-lg focus-visible:outline-gold"
+        >
+          <BrandLogo size="md" />
+        </Link>
+
+        {/* Center: Desktop Nav Links */}
+        <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-5 xl:gap-6">
+          {siteConfig.navLinks.map((link) => {
+            if (link.hasDropdown) {
+              const isPartnerActive = location.pathname.startsWith('/partner');
+              return (
+                <div
+                  key={link.label}
+                  ref={dropdownRef}
+                  className="relative"
+                  onMouseEnter={() => setPartnerMenuOpen(true)}
+                  onMouseLeave={() => setPartnerMenuOpen(false)}
+                >
+                  <button
+                    type="button"
+                    aria-expanded={partnerMenuOpen}
+                    aria-haspopup="true"
+                    onClick={() => setPartnerMenuOpen((v) => !v)}
+                    className={`tap-target inline-flex items-center gap-1 text-sm font-medium transition-colors py-2 ${
+                      isPartnerActive
+                        ? 'text-forest font-semibold'
+                        : 'text-ink-muted hover:text-forest'
+                    }`}
+                  >
+                    <span>{link.label}</span>
+                    <ChevronDown
+                      className={`w-4 h-4 transition-transform duration-150 ${
+                        partnerMenuOpen ? 'rotate-180' : ''
+                      }`}
+                      aria-hidden="true"
+                    />
+                  </button>
+
+                  {/* Desktop Mega-Menu */}
+                  {partnerMenuOpen && (
+                    <div className="absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[620px] z-50">
+                      <div className="rounded-[16px] bg-ivory border border-forest/15 shadow-card-hover p-5">
+                        <div className="flex items-center justify-between pb-3 mb-3 border-b border-forest/10">
+                          <div>
+                            <p className="eyebrow text-gold-dark">Grow With Beej</p>
+                            <p className="text-sm font-serif font-semibold text-forest">
+                              7 Partnership & Manufacturing Models
+                            </p>
+                          </div>
+                          <Link
+                            to="/partner/retail-partnership"
+                            className="text-xs font-bold text-forest hover:text-terracotta inline-flex items-center gap-1"
+                          >
+                            Compare models <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
+                        </div>
+                        <div className="grid grid-cols-2 gap-2">
+                          {partnershipsData.map((p) => (
+                            <Link
+                              key={p.id}
+                              to={`/partner/${p.slug}`}
+                              className="group rounded-[12px] p-3 hover:bg-ivory-warm transition-colors border border-transparent hover:border-forest/10"
+                            >
+                              <div className="flex items-center justify-between">
+                                <span className="text-xs font-bold text-gold-dark">
+                                  {p.number}
+                                </span>
+                                <ArrowRight className="w-3.5 h-3.5 text-forest/40 group-hover:text-forest transition-colors" />
+                              </div>
+                              <p className="font-serif font-semibold text-sm text-forest mt-0.5">
+                                {p.title}
+                              </p>
+                              <p className="text-xs text-ink-muted line-clamp-1 mt-0.5">
+                                {p.shortDesc}
+                              </p>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              );
+            }
+
+            const active =
+              link.to === '/'
+                ? location.pathname === '/'
+                : location.pathname.startsWith(link.to);
+
+            return (
+              <Link
+                key={link.label}
+                to={link.to}
+                className={`text-sm font-medium transition-colors py-2 border-b-2 ${
+                  active
+                    ? 'text-forest font-semibold border-forest'
+                    : 'text-ink-muted hover:text-forest border-transparent'
+                }`}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
+        </nav>
+
+        {/* Right: Language Toggle, Search, Account, Bag, Mobile Menu */}
+        <div className="flex items-center gap-1 sm:gap-2">
+          {/* Language Toggle Placeholder (EN / हिंदी) */}
+          <button
+            type="button"
+            onClick={() => setLang((l) => (l === 'en' ? 'hi' : 'en'))}
+            aria-label={`Switch language, current ${lang === 'en' ? 'English' : 'Hindi'}`}
+            title="Language preference (EN / हिंदी)"
+            className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-forest/15 text-xs font-semibold text-forest hover:bg-ivory-warm transition-colors min-h-[36px]"
+          >
+            <Globe className="w-3.5 h-3.5 text-gold-dark" aria-hidden="true" />
+            <span>{lang === 'en' ? 'EN' : 'हिंदी'}</span>
+          </button>
+
+          {/* Search */}
+          <button
+            type="button"
+            onClick={() => setSearchOpen((v) => !v)}
+            aria-label="Search spices and products"
+            aria-expanded={searchOpen}
+            className="tap-target inline-flex items-center justify-center w-11 h-11 rounded-full text-forest hover:bg-ivory-warm transition-colors"
+          >
+            <Search className="w-5 h-5" aria-hidden="true" />
+          </button>
+
+          {/* Account / Orders */}
+          <Link
+            to="/checkout"
+            aria-label="Checkout and account"
+            title="Checkout & Orders"
+            className="hidden sm:inline-flex tap-target items-center justify-center w-11 h-11 rounded-full text-forest hover:bg-ivory-warm transition-colors"
+          >
+            <User className="w-5 h-5" aria-hidden="true" />
+          </Link>
+
+          {/* Bag Button */}
+          <button
+            type="button"
+            onClick={() => setIsCartOpen(true)}
+            aria-label={`Open shopping bag with ${totalCount} items`}
+            className="relative tap-target inline-flex items-center justify-center gap-1.5 px-3 h-11 rounded-full bg-forest text-ivory hover:bg-forest-deep transition-colors text-xs font-bold"
+          >
+            <ShoppingBag className="w-4 h-4" aria-hidden="true" />
+            <span className="hidden sm:inline">Bag</span>
+            <span className="inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-full bg-gold text-forest-deep text-[11px] font-bold">
+              {totalCount}
+            </span>
+          </button>
+
+          {/* Mobile Menu Toggle */}
+          <button
+            type="button"
+            onClick={() => setMobileOpen((v) => !v)}
+            aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={mobileOpen}
+            className="lg:hidden tap-target inline-flex items-center justify-center w-11 h-11 rounded-full border border-forest/15 text-forest hover:bg-ivory-warm transition-colors"
+          >
+            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          </button>
         </div>
       </div>
 
-      {/* Main Navbar */}
-      <motion.nav
-        initial={isHome ? { y: -24, opacity: 0 } : false}
-        animate={introDone ? { y: 0, opacity: 1 } : { y: -24, opacity: 0 }}
-        transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-        aria-label="Primary Navigation"
-        className={`transition-all duration-300 ${
-          isTransparent
-            ? 'bg-gradient-to-b from-soil/70 via-soil/35 to-transparent text-cream'
-            : 'bg-cream/95 backdrop-blur-md text-soil border-b border-soil/10 shadow-sm'
-        }`}
-      >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[74px] flex items-center justify-between gap-4">
-          {/* Logo Wordmark */}
-          <Link
-            to="/"
-            aria-label="Beej Spices Home"
-            className="focus:outline-none focus-visible:ring-2 focus-visible:ring-turmeric rounded-lg"
-          >
-            <BrandWordmark variant={isTransparent ? 'light' : 'dark'} size="md" />
-          </Link>
-
-          {/* Desktop Links */}
-          <ul className="hidden lg:flex items-center gap-6 xl:gap-7">
-            {siteConfig.navLinks.map((link) => {
-              const active = isActiveLink(link.to);
-              return (
-                <li key={link.label}>
-                  <Link
-                    to={link.to}
-                    onClick={(e) => handleNavClick(e, link.to)}
-                    className={`relative py-2 text-sm font-medium transition-colors ${
-                      isTransparent
-                        ? 'text-cream/90 hover:text-turmeric'
-                        : 'text-soil/85 hover:text-chilli'
-                    }`}
-                  >
-                    {link.label}
-                    <span
-                      className={`absolute left-0 right-0 -bottom-0.5 h-[2px] rounded-full transition-transform duration-300 origin-left ${
-                        isTransparent ? 'bg-turmeric' : 'bg-chilli'
-                      } ${active ? 'scale-x-100' : 'scale-x-0'}`}
-                    />
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-
-          {/* Right Actions */}
-          <div className="flex items-center gap-2 sm:gap-3">
-            <Link
-              to="/shop"
-              className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-turmeric text-soil font-bold text-sm tracking-wide hover:bg-turmeric-light active:scale-95 transition-all shadow-sm tap-target"
-            >
-              Shop Now
-            </Link>
-
-            <button
-              type="button"
-              onClick={() => setIsCartOpen(true)}
-              aria-label={`Open shopping bag, ${totalCount} items`}
-              className={`relative tap-target inline-flex items-center justify-center w-11 h-11 rounded-full transition-colors ${
-                isTransparent
-                  ? 'bg-cream/15 text-cream hover:bg-cream/25'
-                  : 'bg-sand text-soil hover:bg-sand-dark'
-              }`}
-            >
-              <ShoppingBag className="w-5 h-5" />
-              {totalCount > 0 && (
-                <span className="absolute -top-0.5 -right-0.5 min-w-[20px] h-5 px-1 rounded-full bg-chilli text-cream text-[11px] font-bold flex items-center justify-center">
-                  {totalCount}
-                </span>
-              )}
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setMobileMenuOpen((v) => !v)}
-              aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-              aria-expanded={mobileMenuOpen}
-              className={`lg:hidden tap-target inline-flex items-center justify-center w-11 h-11 rounded-full transition-colors ${
-                isTransparent
-                  ? 'bg-cream/15 text-cream hover:bg-cream/25'
-                  : 'bg-soil text-cream hover:bg-soil-light'
-              }`}
-            >
-              {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-            </button>
-          </div>
-        </div>
-      </motion.nav>
-
-      {/* Mobile Full-Screen Chilli Red Menu */}
-      <AnimatePresence>
-        {mobileMenuOpen && (
-          <motion.div
-            key="mobile-chilli-menu"
-            initial={{ clipPath: 'circle(0% at 92% 4%)' }}
-            animate={{ clipPath: 'circle(150% at 92% 4%)' }}
-            exit={{ clipPath: 'circle(0% at 92% 4%)' }}
-            transition={{ duration: 0.5, ease: [0.76, 0, 0.24, 1] }}
-            className="fixed inset-0 z-[60] bg-chilli text-cream flex flex-col justify-between p-6 overflow-y-auto texture-jute"
-          >
-            <div className="relative z-10 flex items-center justify-between">
-              <Link to="/" onClick={() => setMobileMenuOpen(false)}>
-                <BrandWordmark variant="chilli" size="md" />
-              </Link>
+      {/* Expandable Search Bar with Instant Suggestions */}
+      {searchOpen && (
+        <div className="border-t border-forest/10 bg-ivory px-4 py-4 shadow-card">
+          <div className="max-w-3xl mx-auto">
+            <form onSubmit={handleSearchSubmit} className="flex gap-2">
+              <div className="relative flex-1">
+                <Search
+                  className="w-4 h-4 text-ink-subtle absolute left-3.5 top-1/2 -translate-y-1/2"
+                  aria-hidden="true"
+                />
+                <input
+                  ref={searchInputRef}
+                  type="search"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder="Search turmeric, cumin, coriander, chia seeds, honey…"
+                  className="w-full rounded-full bg-white border border-forest/20 pl-10 pr-4 py-2.5 text-sm text-ink focus:outline-none focus:border-forest"
+                />
+              </div>
+              <button
+                type="submit"
+                className="tap-target px-5 rounded-full bg-forest text-ivory text-sm font-bold hover:bg-forest-deep transition-colors"
+              >
+                Search
+              </button>
               <button
                 type="button"
-                onClick={() => setMobileMenuOpen(false)}
-                aria-label="Close navigation menu"
-                className="tap-target inline-flex items-center justify-center w-11 h-11 rounded-full bg-soil/25 text-cream hover:bg-soil/40 transition-colors"
+                onClick={() => setSearchOpen(false)}
+                aria-label="Close search"
+                className="tap-target w-11 h-11 rounded-full border border-forest/15 flex items-center justify-center text-ink-muted hover:text-forest"
               >
-                <X className="w-6 h-6" />
+                <X className="w-4 h-4" />
               </button>
-            </div>
+            </form>
 
-            <nav className="relative z-10 my-8" aria-label="Mobile Navigation">
-              <ul className="space-y-3">
-                {siteConfig.navLinks.map((link, idx) => (
-                  <motion.li
-                    key={link.label}
-                    initial={{ x: -24, opacity: 0 }}
-                    animate={{ x: 0, opacity: 1 }}
-                    transition={{ delay: 0.12 + idx * 0.05, duration: 0.4 }}
-                  >
+            {searchSuggestions.length > 0 && (
+              <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {searchSuggestions.map((item) => {
+                  const def = getDefaultVariant(item);
+                  return (
                     <Link
-                      to={link.to}
-                      onClick={(e) => handleNavClick(e, link.to)}
-                      className="flex items-center justify-between py-2.5 border-b border-cream/15 font-serif text-3xl sm:text-4xl font-semibold text-cream hover:text-turmeric transition-colors"
+                      key={item.id}
+                      to={`/product/${item.slug}`}
+                      onClick={() => setSearchOpen(false)}
+                      className="flex items-center gap-3 p-2 rounded-[12px] bg-white border border-forest/10 hover:border-forest/30 transition-colors"
+                    >
+                      {item.image ? (
+                        <img
+                          src={item.image}
+                          alt={item.name}
+                          width={44}
+                          height={44}
+                          className="w-11 h-11 rounded-lg object-cover shrink-0 bg-ivory"
+                        />
+                      ) : (
+                        <div className="w-11 h-11 rounded-lg bg-ivory-warm shrink-0" />
+                      )}
+                      <div className="min-w-0 flex-1">
+                        <p className="text-sm font-semibold text-forest truncate">
+                          {item.name}
+                        </p>
+                        <p className="text-xs text-ink-muted">
+                          {item.category} · {formatINR(def.price)}
+                        </p>
+                      </div>
+                    </Link>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Mobile Navigation Drawer */}
+      {mobileOpen && (
+        <div className="lg:hidden border-t border-forest/10 bg-ivory max-h-[calc(100vh-108px)] overflow-y-auto px-4 py-5 space-y-2">
+          <div className="flex items-center justify-between pb-3 mb-2 border-b border-forest/10">
+            <span className="text-xs font-bold uppercase tracking-wider text-ink-muted">
+              Navigation
+            </span>
+            <button
+              type="button"
+              onClick={() => setLang((l) => (l === 'en' ? 'hi' : 'en'))}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-forest/15 text-xs font-semibold text-forest"
+            >
+              <Globe className="w-3.5 h-3.5 text-gold-dark" />
+              {lang === 'en' ? 'EN / हिंदी' : 'हिंदी / EN'}
+            </button>
+          </div>
+
+          <nav aria-label="Mobile navigation" className="space-y-1">
+            {siteConfig.navLinks.map((link) => {
+              if (link.hasDropdown) {
+                return (
+                  <div key={link.label} className="border-b border-forest/10 pb-2">
+                    <button
+                      type="button"
+                      aria-expanded={mobilePartnerOpen}
+                      onClick={() => setMobilePartnerOpen((v) => !v)}
+                      className="tap-target w-full flex items-center justify-between py-2.5 text-base font-serif font-semibold text-forest"
                     >
                       <span>{link.label}</span>
-                      <ArrowUpRight className="w-6 h-6 text-turmeric" />
-                    </Link>
-                  </motion.li>
-                ))}
-              </ul>
-            </nav>
+                      <ChevronDown
+                        className={`w-5 h-5 transition-transform ${
+                          mobilePartnerOpen ? 'rotate-180' : ''
+                        }`}
+                      />
+                    </button>
+                    {mobilePartnerOpen && (
+                      <div className="pl-3 space-y-1 pt-1">
+                        {partnershipsData.map((p) => (
+                          <Link
+                            key={p.id}
+                            to={`/partner/${p.slug}`}
+                            className="tap-target flex items-center justify-between py-2 px-3 rounded-lg text-sm text-ink hover:bg-ivory-warm"
+                          >
+                            <span>
+                              {p.number}. {p.title}
+                            </span>
+                            <ArrowRight className="w-4 h-4 text-forest/50" />
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                );
+              }
 
-            <div className="relative z-10 space-y-4 pt-4 border-t border-cream/20">
-              <p className="font-devanagari text-lg text-turmeric">
-                {siteConfig.brand.taglineHindi} — <span className="font-sans text-sm text-cream/90 italic">{siteConfig.brand.tagline}</span>
-              </p>
-              <div className="grid grid-cols-2 gap-3">
+              return (
                 <Link
-                  to="/shop"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="tap-target inline-flex items-center justify-center rounded-full bg-turmeric text-soil font-bold text-sm py-3 px-4"
+                  key={link.label}
+                  to={link.to}
+                  className="tap-target flex items-center justify-between py-2.5 border-b border-forest/10 text-base font-serif font-semibold text-forest"
                 >
-                  Shop Spices
+                  <span>{link.label}</span>
+                  <ArrowRight className="w-4 h-4 text-forest/40" />
                 </Link>
-                <Link
-                  to="/stores"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="tap-target inline-flex items-center justify-center gap-1.5 rounded-full bg-soil text-cream font-semibold text-sm py-3 px-4"
-                >
-                  <MapPin className="w-4 h-4 text-turmeric" />
-                  Gurugram Store
-                </Link>
-              </div>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+              );
+            })}
+          </nav>
+
+          <div className="pt-3 grid grid-cols-2 gap-2.5">
+            <Link
+              to="/shop"
+              className="tap-target inline-flex items-center justify-center rounded-full bg-forest text-ivory text-sm font-bold py-2.5 px-4"
+            >
+              Shop Spices
+            </Link>
+            <Link
+              to="/stores"
+              className="tap-target inline-flex items-center justify-center rounded-full border border-forest text-forest text-sm font-bold py-2.5 px-4"
+            >
+              Store Locator
+            </Link>
+          </div>
+        </div>
+      )}
     </header>
   );
 }

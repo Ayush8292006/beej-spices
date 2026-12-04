@@ -1,0 +1,1473 @@
+[
+  {
+    "id": "kota-coriander-whole",
+    "slug": "kota-coriander-whole",
+    "name": "Kota Coriander Whole (Dhania)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Seed",
+    "origin": "Kota, Rajasthan",
+    "featured": true,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 42,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-46-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.46 PM (2).jpeg",
+    "alt": "Beej Traceable Spices Coriander Whole Dhania 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-46-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.46 PM (2).jpeg", "label": "100g Kraft Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 50, "mrp": 60, "sku": "BJ-CORW-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 115, "mrp": 135, "sku": "BJ-CORW-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 215, "mrp": 250, "sku": "BJ-CORW-500", "stockStatus": "in_stock" },
+      { "size": "1kg", "price": 410, "mrp": 480, "sku": "BJ-CORW-1000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-KOTA-2604",
+    "shortNote": "Bright citrusy-nutty whole coriander seeds harvested in Hadoti, Kota.",
+    "description": "Sourced near-directly from partner farmers in the Hadoti belt of Kota, Rajasthan. Plump, golden-green coriander seeds cleaned gently at our Arandkhera facility so the volatile essential oils burst open when toasted or freshly crushed.",
+    "howToUse": "Dry-roast lightly on low heat before grinding for fresh sabzi masalas, or crush coarsely with a rolling pin for samosa fillings and tadkas.",
+    "storage": "Reseal the zip-lock kraft pouch tightly or transfer to a cool, dry glass jar away from stove steam.",
+    "labelling": {
+      "ingredients": "100% Whole Coriander Seeds (Coriandrum sativum)",
+      "netWeight": "100g / 250g / 500g / 1kg",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "rajasthan-cumin",
+    "slug": "rajasthan-cumin",
+    "name": "Rajasthan Pesticide-Free Cumin (Jeera)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Seed",
+    "origin": "Western Rajasthan",
+    "featured": true,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 56,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-50-pm-3.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.50 PM (3).jpeg",
+    "alt": "Beej Pesticide Free Cumin 250g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-50-pm-3.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.50 PM (3).jpeg", "label": "250g Kraft Pouch" },
+      { "webp": "/optimized/1-39-49-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.49 PM (2).jpeg", "label": "Whole Spice Feature" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 80, "mrp": 95, "sku": "BJ-CUM-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 180, "mrp": 210, "sku": "BJ-CUM-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 345, "mrp": 395, "sku": "BJ-CUM-500", "stockStatus": "in_stock" },
+      { "size": "1kg", "price": 660, "mrp": 760, "sku": "BJ-CUM-1000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-CUM-2605",
+    "shortNote": "Bold, smoky-warm aroma with clean machine-sorted seeds and zero dust.",
+    "description": "Cultivated using IPM and pesticide-free practices across Rajasthan's arid cumin belt. Each seed is uniformly graded to remove stalks and dust so it crackles crisply in warm ghee.",
+    "howToUse": "Splutter in warm ghee for jeera rice and dals, or dry-roast and grind into smoky bhuna jeera for raita and chaas.",
+    "storage": "Store in an airtight container away from moisture.",
+    "labelling": {
+      "ingredients": "100% Whole Cumin Seeds (Cuminum cyminum)",
+      "netWeight": "100g / 250g / 500g / 1kg",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "lakadong-haldi",
+    "slug": "lakadong-haldi",
+    "name": "Lakadong Haldi (Turmeric Powder)",
+    "category": "Ground Spices",
+    "categorySlug": "ground-spices",
+    "type": "Ground Powder",
+    "origin": "Meghalaya",
+    "featured": true,
+    "bestseller": true,
+    "published": true,
+    "rating": 5.0,
+    "reviewCount": 64,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-52-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.52 PM.jpeg",
+    "alt": "Beej Lakadong Haldi 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-52-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.52 PM.jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 120, "mrp": 140, "sku": "BJ-LAK-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 280, "mrp": 325, "sku": "BJ-LAK-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 540, "mrp": 620, "sku": "BJ-LAK-500", "stockStatus": "low_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-LAK-2603",
+    "shortNote": "Naturally rich deep-amber turmeric treasured for high curcumin & aroma.",
+    "description": "Grown in the mineral-rich hills of Meghalaya and milled cool without synthetic dyes. Only half a teaspoon lends curries, dals, and golden milk a deep ochre glow and warm peppery notes.",
+    "howToUse": "Bloom in warm oil or ghee for everyday dals and sabzis, or whisk 1/4 tsp into warm milk with a crack of Sikkim Black Pepper.",
+    "storage": "Keep sealed away from direct sunlight to preserve natural curcumin colour.",
+    "labelling": {
+      "ingredients": "100% Lakadong Turmeric Rhizome Powder",
+      "netWeight": "100g / 250g / 500g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "himalayan-haldi",
+    "slug": "himalayan-haldi",
+    "name": "Himalayan Haldi (Turmeric Powder)",
+    "category": "Ground Spices",
+    "categorySlug": "ground-spices",
+    "type": "Ground Powder",
+    "origin": "Himalayan Foothills",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 29,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-52-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.52 PM (1).jpeg",
+    "alt": "Beej Himalayan Haldi 250g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-52-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.52 PM (1).jpeg", "label": "250g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 75, "mrp": 90, "sku": "BJ-HIMH-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 170, "mrp": 195, "sku": "BJ-HIMH-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 325, "mrp": 370, "sku": "BJ-HIMH-500", "stockStatus": "in_stock" },
+      { "size": "1kg", "price": 620, "mrp": 710, "sku": "BJ-HIMH-1000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-HIM-2601",
+    "shortNote": "Clean mountain-grown everyday turmeric with bright natural colour.",
+    "description": "Sun-cured mountain turmeric gently ground for daily Indian cooking. Free from added colours, starch, or lead chromate.",
+    "howToUse": "Use across everyday dals, khichdi, marinades, and pickle preparations.",
+    "storage": "Keep airtight in a cool, dark pantry.",
+    "labelling": {
+      "ingredients": "100% Pure Turmeric Powder",
+      "netWeight": "100g / 250g / 500g / 1kg",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "red-chilli-powder",
+    "slug": "red-chilli-powder",
+    "name": "Red Chilli Powder (Lal Mirch)",
+    "category": "Ground Spices",
+    "categorySlug": "ground-spices",
+    "type": "Ground Powder",
+    "origin": "Rajasthan & Madhya Pradesh",
+    "featured": true,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 47,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-50-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.50 PM (2).jpeg",
+    "alt": "Beej Red Chilli Powder 250g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-50-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.50 PM (2).jpeg", "label": "250g Pouch" },
+      { "webp": "/optimized/1-39-48-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.48 PM (1).jpeg", "label": "Kitchen Essentials" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 65, "mrp": 75, "sku": "BJ-CHIL-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 150, "mrp": 175, "sku": "BJ-CHIL-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 285, "mrp": 330, "sku": "BJ-CHIL-500", "stockStatus": "in_stock" },
+      { "size": "1kg", "price": 550, "mrp": 630, "sku": "BJ-CHIL-1000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-RCH-2604",
+    "shortNote": "Natural crimson hue and balanced warmth—never dyed, never diluted.",
+    "description": "Sun-dried whole red chillies destemmed, cleaned, and cold-ground at Arandkhera, Kota. Brings honest warmth and rich natural red colour to gravies and tadkas.",
+    "howToUse": "Add to tomato-onion bases on medium flame, or finish hot ghee tadkas off the heat for vivid colour.",
+    "storage": "Always use a dry spoon and keep sealed away from humidity.",
+    "labelling": {
+      "ingredients": "100% Ground Red Chillies",
+      "netWeight": "100g / 250g / 500g / 1kg",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "coriander-powder",
+    "slug": "coriander-powder",
+    "name": "Kota Coriander Powder (Dhania)",
+    "category": "Ground Spices",
+    "categorySlug": "ground-spices",
+    "type": "Ground Powder",
+    "origin": "Kota, Rajasthan",
+    "featured": true,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 38,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-50-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.50 PM (1).jpeg",
+    "alt": "Beej Coriander Powder 250g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-50-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.50 PM (1).jpeg", "label": "250g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 45, "mrp": 55, "sku": "BJ-CORP-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 100, "mrp": 120, "sku": "BJ-CORP-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 190, "mrp": 225, "sku": "BJ-CORP-500", "stockStatus": "in_stock" },
+      { "size": "1kg", "price": 360, "mrp": 420, "sku": "BJ-CORP-1000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-KOTA-2604B",
+    "shortNote": "Freshly milled from Kota dhania seeds for sweet-citrusy gravy body.",
+    "description": "Milled in small batches from Kota whole coriander seeds at our Arandkhera facility. Keeps its warm, sweet-citrusy fragrance intact without woody husk fillers.",
+    "howToUse": "Generous spoonfuls thicken homestyle curries and coat dry sabzis like aloo-gobhi and bhindi.",
+    "storage": "Keep sealed tightly in a cool cabinet.",
+    "labelling": {
+      "ingredients": "100% Ground Coriander Seeds",
+      "netWeight": "100g / 250g / 500g / 1kg",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "nagaur-fenugreek",
+    "slug": "nagaur-fenugreek",
+    "name": "Nagaur Fenugreek Seeds (Maythi)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Seed",
+    "origin": "Nagaur, Rajasthan",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 24,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-43-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.43 PM (2).jpeg",
+    "alt": "Beej Fenugreek Maythi 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-43-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.43 PM (2).jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 50, "mrp": 60, "sku": "BJ-FEN-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 110, "mrp": 130, "sku": "BJ-FEN-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 205, "mrp": 240, "sku": "BJ-FEN-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-NGR-2602",
+    "shortNote": "Golden Nagaur methi dana prized for kadhi, pickles & overnight soaking.",
+    "description": "Famed across India for its clean bittersweet character and warm maple-like aroma when tempered. Sourced from Rajasthan's Nagaur belt.",
+    "howToUse": "Crack 1/4 tsp in hot oil for kadhi, pumpkin sabzi, and South Indian sambar, or soak overnight for morning wellness.",
+    "storage": "Store airtight in a cool, dry jar.",
+    "labelling": {
+      "ingredients": "100% Whole Fenugreek Seeds",
+      "netWeight": "100g / 250g / 500g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "garam-masala",
+    "slug": "garam-masala",
+    "name": "Homestyle Garam Masala",
+    "category": "Blended Masalas",
+    "categorySlug": "blended-masalas",
+    "type": "Blend",
+    "origin": "Blended at Kota, Rajasthan",
+    "featured": true,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 51,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-53-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.53 PM (1).jpeg",
+    "alt": "Beej Garam Masala kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-53-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.53 PM (1).jpeg", "label": "Kraft Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 130, "mrp": 150, "sku": "BJ-GRM-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 250, "mrp": 290, "sku": "BJ-GRM-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 480, "mrp": 550, "sku": "BJ-GRM-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-GRM-2604",
+    "shortNote": "Small-batch blend of whole cloves, cardamom, cinnamon, pepper & mace.",
+    "description": "Crafted exclusively from whole traceable spices—never spent husk or artificial flavouring. A pinch at the end of cooking fills the room with warmth.",
+    "howToUse": "Dust lightly over simmering curries, biryanis, or rajma in the final two minutes.",
+    "storage": "Keep tightly sealed away from stove heat.",
+    "labelling": {
+      "ingredients": "Coriander, Cumin, Black Pepper, Clove, Green Cardamom, Big Cardamom, Cinnamon, Javitri, Nutmeg, Bay Leaf",
+      "netWeight": "100g / 250g / 500g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "chaat-magic",
+    "slug": "chaat-magic",
+    "name": "Chaat Magic Seasoning",
+    "category": "Blended Masalas",
+    "categorySlug": "blended-masalas",
+    "type": "Blend",
+    "origin": "Kota, Rajasthan",
+    "featured": false,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.7,
+    "reviewCount": 33,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-50-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.50 PM.jpeg",
+    "alt": "Beej Chaat Magic seasoning shaker jar",
+    "gallery": [
+      { "webp": "/optimized/1-39-50-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.50 PM.jpeg", "label": "Shaker Jar" },
+      { "webp": "/optimized/1-39-53-pm-3.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.53 PM (3).jpeg", "label": "Flip-Top Sprinkle Cap" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 95, "mrp": 115, "sku": "BJ-CHT-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 210, "mrp": 250, "sku": "BJ-CHT-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-CHT-2603",
+    "shortNote": "Zesty flip-top sprinkler blend for fruits, chaats, salads, and snacks.",
+    "description": "Tangy amchur, roasted cumin, black salt, and warm spices in a convenient shaker bottle for instant street-style sparkle at home.",
+    "howToUse": "Sprinkle generously over fresh fruit bowls, sprouts, pakoras, paneer tikka, and masala soda.",
+    "storage": "Close flip-top lid tightly after use.",
+    "labelling": {
+      "ingredients": "Dry Mango Powder, Black Salt, Cumin, Black Pepper, Ginger, Mint, Asafoetida",
+      "netWeight": "100g / 250g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "sikkim-black-pepper",
+    "slug": "sikkim-black-pepper",
+    "name": "Sikkim Black Pepper (Kali Mirch)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Spice",
+    "origin": "Sikkim",
+    "featured": true,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 31,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-53-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.53 PM.jpeg",
+    "alt": "Beej Sikkim Black Pepper 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-53-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.53 PM.jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 150, "mrp": 175, "sku": "BJ-PEP-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 355, "mrp": 410, "sku": "BJ-PEP-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 690, "mrp": 790, "sku": "BJ-PEP-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-SIK-2602",
+    "shortNote": "Bold, high-piperine organic mountain peppercorns with sharp citrus bite.",
+    "description": "Dense, sun-dried black peppercorns from Sikkim's organic hills. Ideal for pepper mills, freshly cracked eggs, kadha, and rich gravies.",
+    "howToUse": "Crack fresh in a mortar or grinder right before serving.",
+    "storage": "Store in an airtight jar away from sunlight.",
+    "labelling": {
+      "ingredients": "100% Whole Black Peppercorns",
+      "netWeight": "100g / 250g / 500g",
+      "bestBefore": "18 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "green-cardamom",
+    "slug": "green-cardamom",
+    "name": "Green Cardamom (Hari Elaichi)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Spice",
+    "origin": "Western Ghats",
+    "featured": false,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 44,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-56-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.56 PM.jpeg",
+    "alt": "Beej Green Cardamom jar",
+    "gallery": [
+      { "webp": "/optimized/1-39-56-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.56 PM.jpeg", "label": "Cardamom Jar" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 260, "mrp": 300, "sku": "BJ-ELC-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 620, "mrp": 710, "sku": "BJ-ELC-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-ELC-2603",
+    "shortNote": "Plump, naturally vibrant pods bursting with sweet-floral black seeds.",
+    "description": "Hand-graded green cardamom pods packed with dark aromatic seeds—free from artificial green dye. Two bruised pods lift an entire pot of masala chai.",
+    "howToUse": "Lightly crush pods before steeping in tea, kheer, biryani, or festive desserts.",
+    "storage": "Keep tightly sealed away from light to retain natural green colour.",
+    "labelling": {
+      "ingredients": "100% Whole Green Cardamom Pods",
+      "netWeight": "100g / 250g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "big-cardamom",
+    "slug": "big-cardamom",
+    "name": "Big Cardamom (Badi Elaichi)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Spice",
+    "origin": "Eastern Himalayas",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 19,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-49-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.49 PM.jpeg",
+    "alt": "Beej Big Cardamom 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-49-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.49 PM.jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "50g", "price": 160, "mrp": 185, "sku": "BJ-BELC-50", "stockStatus": "in_stock" },
+      { "size": "100g", "price": 300, "mrp": 350, "sku": "BJ-BELC-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 720, "mrp": 820, "sku": "BJ-BELC-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-BELC-2601",
+    "shortNote": "Smoky, camphor-rich black pods essential for slow-cooked biryanis & dals.",
+    "description": "Large, resinous black cardamom pods gently cured for deep smoky warmth in rajma, chole, pulao, and meat curries.",
+    "howToUse": "Crack one pod slightly and simmer in oil at the beginning of cooking.",
+    "storage": "Store airtight in a cool cupboard.",
+    "labelling": {
+      "ingredients": "100% Whole Black Cardamom Pods",
+      "netWeight": "50g / 100g / 250g",
+      "bestBefore": "18 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "clove-whole",
+    "slug": "clove-whole",
+    "name": "Whole Cloves (Laung)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Spice",
+    "origin": "South India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 27,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-48-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.48 PM (2).jpeg",
+    "alt": "Beej Whole Cloves Laung 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-48-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.48 PM (2).jpeg", "label": "100g Pouch" },
+      { "webp": "/optimized/1-39-45-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.45 PM (2).jpeg", "label": "Clove Jar" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 150, "mrp": 175, "sku": "BJ-CLV-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 350, "mrp": 410, "sku": "BJ-CLV-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-CLV-2602",
+    "shortNote": "Oil-rich intact flower buds for garam masala, pulao, and winter chai.",
+    "description": "Unbroken, aromatic clove buds rich in natural eugenol oil. Never oil-extracted before packing.",
+    "howToUse": "Simmer 2–3 buds in rice, broths, or spiced teas.",
+    "storage": "Keep airtight away from humidity.",
+    "labelling": {
+      "ingredients": "100% Whole Cloves",
+      "netWeight": "100g / 250g",
+      "bestBefore": "18 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "fennel-seeds",
+    "slug": "fennel-seeds",
+    "name": "Fennel Seeds (Saunf)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Seed",
+    "origin": "Rajasthan & Gujarat",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 22,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-44-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.44 PM (2).jpeg",
+    "alt": "Beej Fennel Seeds Saunf 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-44-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.44 PM (2).jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 60, "mrp": 75, "sku": "BJ-FNL-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 140, "mrp": 165, "sku": "BJ-FNL-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 260, "mrp": 310, "sku": "BJ-FNL-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-FNL-2603",
+    "shortNote": "Sweet, cooling green saunf for pickles, Kashmiri curries & post-meal mukhwas.",
+    "description": "Naturally sweet, fragrant green fennel seeds cleaned cleanly without sugar coating or artificial colour.",
+    "howToUse": "Toast lightly as a digestive after meals, steep in herbal tea, or grind for Kashmiri dum aloo and achari masalas.",
+    "storage": "Keep sealed in a dry pantry.",
+    "labelling": {
+      "ingredients": "100% Whole Fennel Seeds",
+      "netWeight": "100g / 250g / 500g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "carom-seeds-ajwain",
+    "slug": "carom-seeds-ajwain",
+    "name": "Green Ajwain (Carom Seeds)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Seed",
+    "origin": "Rajasthan",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.7,
+    "reviewCount": 18,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-45-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.45 PM (1).jpeg",
+    "alt": "Beej Green Ajwain Carom Seeds 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-45-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.45 PM (1).jpeg", "label": "Green Ajwain 100g" },
+      { "webp": "/optimized/1-39-48-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.48 PM.jpeg", "label": "Classic Carom Seeds 100g" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 50, "mrp": 65, "sku": "BJ-AJW-100", "stockStatus": "in_stock" },
+      { "size": "100g (Green Select)", "price": 100, "mrp": 120, "sku": "BJ-GAJW-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 195, "mrp": 230, "sku": "BJ-AJW-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-AJW-2603",
+    "shortNote": "Pungent, thymol-rich ajwain for parathas, pakora batters, and digestion.",
+    "description": "Clean, bold carom seeds with high natural thymol aroma. Gently rub between palms before folding into doughs or tadkas.",
+    "howToUse": "Add to ajwain parathas, arbi sabzi, besan batters, or steep in warm water.",
+    "storage": "Keep airtight in a cool spot.",
+    "labelling": {
+      "ingredients": "100% Whole Carom Seeds",
+      "netWeight": "100g / 250g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "cinnamon-cigar",
+    "slug": "cinnamon-cigar",
+    "name": "Cinnamon Cigar (Dalchini)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Bark",
+    "origin": "India / Estate Sourced",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 21,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-55-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.55 PM (1).jpeg",
+    "alt": "Beej Cinnamon Cigar 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-55-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.55 PM (1).jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 160, "mrp": 190, "sku": "BJ-CIN-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 380, "mrp": 440, "sku": "BJ-CIN-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-CIN-2601",
+    "shortNote": "Delicate rolled cinnamon quills with warm, subtly sweet fragrance.",
+    "description": "True rolled cinnamon cigars with layered papery bark and warm woody sweetness—never thick harsh cassia.",
+    "howToUse": "Simmer whole sticks in biryanis, masala chai, stewed fruits, or grind fresh for baking.",
+    "storage": "Store sealed away from moisture.",
+    "labelling": {
+      "ingredients": "100% Whole Cinnamon Quills",
+      "netWeight": "100g / 250g",
+      "bestBefore": "18 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "javitri-nutmace",
+    "slug": "javitri-nutmace",
+    "name": "Javitri (Whole Mace)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Aril",
+    "origin": "South India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 16,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-45-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.45 PM.jpeg",
+    "alt": "Beej Javitri Nutmace 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-45-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.45 PM.jpeg", "label": "100g Pouch" },
+      { "webp": "/optimized/1-39-55-pm-3.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.55 PM (3).jpeg", "label": "50g Pouch" }
+    ],
+    "variants": [
+      { "size": "50g", "price": 160, "mrp": 190, "sku": "BJ-JAV-50", "stockStatus": "in_stock" },
+      { "size": "100g", "price": 350, "mrp": 400, "sku": "BJ-JAV-100", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-JAV-2602",
+    "shortNote": "Lacy saffron-orange mace blades for Mughlai gravies, nihari & biryani.",
+    "description": "Sun-dried outer aril of the nutmeg fruit with delicate citrus-nutmeg warmth that anchors festive biryanis and rich kormas.",
+    "howToUse": "Toast lightly with whole spices for garam masala or steep a single blade in simmering gravy.",
+    "storage": "Keep airtight away from light.",
+    "labelling": {
+      "ingredients": "100% Whole Mace (Javitri)",
+      "netWeight": "50g / 100g",
+      "bestBefore": "18 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "nutmeg-jaiphal",
+    "slug": "nutmeg-jaiphal",
+    "name": "Whole Nutmeg (Jaiphal)",
+    "category": "Whole Spices",
+    "categorySlug": "whole-spices",
+    "type": "Whole Seed",
+    "origin": "South India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 14,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-56-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.56 PM (2).jpeg",
+    "alt": "Beej Nutmeg Jaiphal 50g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-56-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.56 PM (2).jpeg", "label": "50g Pouch" }
+    ],
+    "variants": [
+      { "size": "50g", "price": 100, "mrp": 120, "sku": "BJ-NUT-50", "stockStatus": "in_stock" },
+      { "size": "100g", "price": 190, "mrp": 225, "sku": "BJ-NUT-100", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-NUT-2601",
+    "shortNote": "Whole aromatic jaiphal kernels—freshly grate a pinch into sweets & kormas.",
+    "description": "Dense, oil-rich whole nutmegs that keep their sweet, nutty warmth far longer than pre-ground nutmeg.",
+    "howToUse": "Grate a tiny pinch fresh over gajar halwa, kheer, spinach soups, or mutton korma.",
+    "storage": "Store sealed in a dry container.",
+    "labelling": {
+      "ingredients": "100% Whole Nutmeg (Jaiphal)",
+      "netWeight": "50g / 100g",
+      "bestBefore": "24 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "compounded-hing",
+    "slug": "compounded-hing",
+    "name": "Premium Compounded Hing Powder",
+    "category": "Ground Spices",
+    "categorySlug": "ground-spices",
+    "type": "Ground Powder",
+    "origin": "Processed at Kota, Rajasthan",
+    "featured": false,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 37,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-43-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.43 PM.jpeg",
+    "alt": "Beej Premium Compounded Hing Powder 25g jar",
+    "gallery": [
+      { "webp": "/optimized/1-39-43-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.43 PM.jpeg", "label": "25g Jar" },
+      { "webp": "/optimized/1-39-55-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.55 PM.jpeg", "label": "100g Jar" },
+      { "webp": "/optimized/1-39-44-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.44 PM.jpeg", "label": "25g + 100g Pack Sizes" }
+    ],
+    "variants": [
+      { "size": "25g", "price": 75, "mrp": 90, "sku": "BJ-HNG-25", "stockStatus": "in_stock" },
+      { "size": "100g", "price": 260, "mrp": 310, "sku": "BJ-HNG-100", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-HNG-2603",
+    "shortNote": "Potent, clean asafoetida for unmistakable dal tadka & kadhi aroma.",
+    "description": "Compounded asafoetida formulated without artificial colours or preservatives. A tiny pinch blooms immediately in warm ghee.",
+    "howToUse": "Drop a pinch into warm ghee or oil right after cumin seeds crackle.",
+    "storage": "Keep lid tightly sealed to lock in its powerful aroma.",
+    "labelling": {
+      "ingredients": "Edible Starch, Gum Arabic, Asafoetida",
+      "netWeight": "25g / 100g",
+      "bestBefore": "18 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "ginger-powder",
+    "slug": "ginger-powder",
+    "name": "Dry Ginger Powder (Sonth)",
+    "category": "Ground Spices",
+    "categorySlug": "ground-spices",
+    "type": "Ground Powder",
+    "origin": "Kota Facility Packed",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.7,
+    "reviewCount": 15,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-43-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.43 PM (1).jpeg",
+    "alt": "Beej Ginger Powder Sonth jar",
+    "gallery": [
+      { "webp": "/optimized/1-39-43-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.43 PM (1).jpeg", "label": "Sonth Jar" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 110, "mrp": 130, "sku": "BJ-GNG-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 250, "mrp": 295, "sku": "BJ-GNG-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-GNG-2602",
+    "shortNote": "Warm, peppery sun-dried sonth for masala chai, kadha & Kashmiri rogan josh.",
+    "description": "Finely milled dry ginger root with zero anti-caking agents or fillers. Essential for winter warming teas, laddoos, and spice blends.",
+    "howToUse": "Simmer 1/4 tsp in chai or stir into rajma, chutneys, and festive baking.",
+    "storage": "Keep airtight away from damp spoons.",
+    "labelling": {
+      "ingredients": "100% Dried Ginger Root Powder",
+      "netWeight": "100g / 250g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "amchur-powder",
+    "slug": "amchur-powder",
+    "name": "Dry Mango Powder (Amchur)",
+    "category": "Ground Spices",
+    "categorySlug": "ground-spices",
+    "type": "Ground Powder",
+    "origin": "North India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 20,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-56-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.56 PM (1).jpeg",
+    "alt": "Beej Amchur 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-56-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.56 PM (1).jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 80, "mrp": 95, "sku": "BJ-AMC-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 185, "mrp": 215, "sku": "BJ-AMC-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-AMC-2601",
+    "shortNote": "Bright fruity tang from sun-dried unripe green mangoes.",
+    "description": "Finely ground unripe green mangoes giving bhindi, stuffed karela, chole, and street chaats crisp tartness without adding moisture.",
+    "howToUse": "Dust into dry sabzis near the end of cooking or mix into stuffing blends.",
+    "storage": "Keep sealed tightly away from humidity.",
+    "labelling": {
+      "ingredients": "100% Sun-Dried Unripe Mango Powder",
+      "netWeight": "100g / 250g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "star-anise",
+    "slug": "star-anise",
+    "name": "Whole Star Anise (Chakri Phool)",
+    "category": "Herbs & Botanicals",
+    "categorySlug": "herbs-botanicals",
+    "type": "Botanical",
+    "origin": "Northeast India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 14,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-49-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.49 PM (1).jpeg",
+    "alt": "Beej Star Anise kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-49-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.49 PM (1).jpeg", "label": "Kraft Pouch" }
+    ],
+    "variants": [
+      { "size": "50g", "price": 75, "mrp": 90, "sku": "BJ-STA-50", "stockStatus": "in_stock" },
+      { "size": "100g", "price": 140, "mrp": 165, "sku": "BJ-STA-100", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-STA-2602",
+    "shortNote": "Eight-pointed liquorice-sweet botanical stars for biryani, pho & chai.",
+    "description": "Intact, richly fragrant whole star anise pods for aromatic rice dishes, slow-simmered broths, and spiced infusions.",
+    "howToUse": "Steep 1 whole star in biryani rice, mulled drinks, or vegetable stock.",
+    "storage": "Store airtight in a cool pantry.",
+    "labelling": {
+      "ingredients": "100% Whole Star Anise",
+      "netWeight": "50g / 100g",
+      "bestBefore": "18 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "pathar-k-phool",
+    "slug": "pathar-k-phool",
+    "name": "Pathar Ka Phool (Black Stone Flower)",
+    "category": "Herbs & Botanicals",
+    "categorySlug": "herbs-botanicals",
+    "type": "Botanical",
+    "origin": "Central India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 12,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-46-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.46 PM.jpeg",
+    "alt": "Beej Pathar K Phool 50g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-46-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.46 PM.jpeg", "label": "50g Pouch" }
+    ],
+    "variants": [
+      { "size": "50g", "price": 90, "mrp": 110, "sku": "BJ-PKP-50", "stockStatus": "in_stock" },
+      { "size": "100g", "price": 170, "mrp": 200, "sku": "BJ-PKP-100", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-PKP-2601",
+    "shortNote": "Earthy, woody lichen prized in Goda Masala, Chettinad & Lucknowi cuisine.",
+    "description": "Cleanly sorted black stone flower releasing an unmistakable forest-floor umami aroma when briefly warmed in ghee.",
+    "howToUse": "Lightly roast with dry masala spices or bloom a small pinch in ghee for biryanis and meat gravies.",
+    "storage": "Keep airtight away from moisture.",
+    "labelling": {
+      "ingredients": "100% Dried Black Stone Flower (Parmotrema perlatum)",
+      "netWeight": "50g / 100g",
+      "bestBefore": "18 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "chia-seeds",
+    "slug": "chia-seeds",
+    "name": "Raw Chia Seeds",
+    "category": "Super Seeds",
+    "categorySlug": "super-seeds",
+    "type": "Super Seed",
+    "origin": "India",
+    "featured": true,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 48,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-46-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.46 PM (1).jpeg",
+    "alt": "Beej Chia Seeds 200g jar with glass bowl",
+    "gallery": [
+      { "webp": "/optimized/1-39-46-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.46 PM (1).jpeg", "label": "200g Jar" }
+    ],
+    "variants": [
+      { "size": "200g", "price": 180, "mrp": 220, "sku": "BJ-CHIA-200", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 420, "mrp": 495, "sku": "BJ-CHIA-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-CHIA-2604",
+    "shortNote": "Clean, unpolished black & white chia seeds rich in plant fibre & Omega-3.",
+    "description": "Triple-cleaned chia seeds ready to soak in water, coconut milk, smoothies, and overnight oats.",
+    "howToUse": "Soak 1 tbsp in a glass of water or milk for 20 minutes; stir into lemon water, smoothies, or puddings.",
+    "storage": "Keep jar tightly capped in a cool, dry shelf.",
+    "labelling": {
+      "ingredients": "100% Raw Chia Seeds",
+      "netWeight": "200g / 500g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "flax-seeds",
+    "slug": "flax-seeds",
+    "name": "Natural Flax Seeds (Alsi)",
+    "category": "Super Seeds",
+    "categorySlug": "super-seeds",
+    "type": "Super Seed",
+    "origin": "Rajasthan / MP",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 26,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-51-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.51 PM.jpeg",
+    "alt": "Beej Flax Seeds 200g jar with wooden bowl",
+    "gallery": [
+      { "webp": "/optimized/1-39-51-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.51 PM.jpeg", "label": "200g Jar" }
+    ],
+    "variants": [
+      { "size": "200g", "price": 120, "mrp": 145, "sku": "BJ-FLX-200", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 275, "mrp": 325, "sku": "BJ-FLX-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-FLX-2603",
+    "shortNote": "Nutty brown alsi seeds packed with lignans, dietary fibre & Omega-3.",
+    "description": "Whole golden-brown flax seeds cleaned cleanly for roasting, chutneys, smoothies, and multigrain rotis.",
+    "howToUse": "Dry-roast lightly and grind coarsely before sprinkling over salads, dahi, or chapati atta.",
+    "storage": "Keep sealed away from direct heat.",
+    "labelling": {
+      "ingredients": "100% Whole Flax Seeds",
+      "netWeight": "200g / 500g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "pumpkin-seeds",
+    "slug": "pumpkin-seeds",
+    "name": "Raw Pumpkin Seeds (Kaddu Beej)",
+    "category": "Super Seeds",
+    "categorySlug": "super-seeds",
+    "type": "Super Seed",
+    "origin": "India",
+    "featured": true,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 34,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-45-pm-3.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.45 PM (3).jpeg",
+    "alt": "Beej Pumpkin Seeds 200g jar and ceramic bowl",
+    "gallery": [
+      { "webp": "/optimized/1-39-45-pm-3.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.45 PM (3).jpeg", "label": "200g Jar" }
+    ],
+    "variants": [
+      { "size": "200g", "price": 190, "mrp": 225, "sku": "BJ-PMP-200", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 440, "mrp": 510, "sku": "BJ-PMP-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-PMP-2604",
+    "shortNote": "Crisp hulled green pepitas rich in zinc, magnesium & plant protein.",
+    "description": "Unroasted, unsalted AAA-grade green pumpkin seeds—crunchy straight from the jar or lightly toasted with Chaat Magic.",
+    "howToUse": "Snack raw, roast with a pinch of rock salt, or scatter over soups, granola, and salads.",
+    "storage": "Reseal jar tightly after opening.",
+    "labelling": {
+      "ingredients": "100% Hulled Raw Pumpkin Seeds",
+      "netWeight": "200g / 500g",
+      "bestBefore": "9 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "muskmelon-seeds",
+    "slug": "muskmelon-seeds",
+    "name": "Muskmelon Seeds (Magaj)",
+    "category": "Super Seeds",
+    "categorySlug": "super-seeds",
+    "type": "Super Seed",
+    "origin": "India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 18,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-52-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.52 PM (2).jpeg",
+    "alt": "Beej Muskmelon Seeds 200g jar with brass bowl",
+    "gallery": [
+      { "webp": "/optimized/1-39-52-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.52 PM (2).jpeg", "label": "200g Jar" }
+    ],
+    "variants": [
+      { "size": "200g", "price": 220, "mrp": 260, "sku": "BJ-MSK-200", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 510, "mrp": 590, "sku": "BJ-MSK-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-MSK-2603",
+    "shortNote": "Creamy, clean charmagaz seeds for shahi gravies, thandai & laddoos.",
+    "description": "Hand-sorted, unbleached muskmelon kernels that blend into velvety rich gravies and cooling summer thandai.",
+    "howToUse": "Soak 2 tbsp for 30 minutes and grind smooth for paneer gravies, kheer, or dry-roast for winter panjiri.",
+    "storage": "Keep airtight in a cool, dry place.",
+    "labelling": {
+      "ingredients": "100% Hulled Muskmelon Seeds",
+      "netWeight": "200g / 500g",
+      "bestBefore": "9 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "poppy-seeds",
+    "slug": "poppy-seeds",
+    "name": "White Poppy Seeds (Khus Khus)",
+    "category": "Super Seeds",
+    "categorySlug": "super-seeds",
+    "type": "Super Seed",
+    "origin": "India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 23,
+    "stockStatus": "low_stock",
+    "image": "/optimized/1-39-54-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.54 PM (1).jpeg",
+    "alt": "Beej Poppy Seeds 200g jar and bowl",
+    "gallery": [
+      { "webp": "/optimized/1-39-54-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.54 PM (1).jpeg", "label": "200g Jar" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 180, "mrp": 210, "sku": "BJ-POP-100", "stockStatus": "low_stock" },
+      { "size": "200g", "price": 340, "mrp": 395, "sku": "BJ-POP-200", "stockStatus": "low_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-POP-2602",
+    "shortNote": "Nutty, ivory posto / khus khus seeds for Aloo Posto, kormas & halwas.",
+    "description": "Cleanly sieved ivory poppy seeds bringing signature creamy texture and gentle nuttiness to Bengali Aloo Posto and Mughlai curries.",
+    "howToUse": "Soak in warm water for 20 minutes before grinding into a silky paste.",
+    "storage": "Keep airtight away from warmth.",
+    "labelling": {
+      "ingredients": "100% White Poppy Seeds",
+      "netWeight": "100g / 200g",
+      "bestBefore": "9 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "natural-honey",
+    "slug": "natural-honey",
+    "name": "100% Pure Natural Honey",
+    "category": "Honey & Naturals",
+    "categorySlug": "honey-naturals",
+    "type": "Natural Sweetener",
+    "origin": "Indian Apiaries",
+    "featured": true,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 61,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-44-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.44 PM (1).jpeg",
+    "alt": "Beej Natural Honey 500g glass jar with jute lid cover",
+    "gallery": [
+      { "webp": "/optimized/1-39-44-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.44 PM (1).jpeg", "label": "500g Glass Jar" },
+      { "webp": "/optimized/1-39-49-pm-3.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.49 PM (3).jpeg", "label": "Bestseller Feature" }
+    ],
+    "variants": [
+      { "size": "250g", "price": 240, "mrp": 280, "sku": "BJ-HNY-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 440, "mrp": 510, "sku": "BJ-HNY-500", "stockStatus": "in_stock" },
+      { "size": "1kg", "price": 820, "mrp": 950, "sku": "BJ-HNY-1000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-HNY-2604",
+    "shortNote": "Golden, unheated multiflora honey with zero added sugar or syrups.",
+    "description": "Raw, ethically harvested golden honey bottled in reusable glass with a rustic jute cap. No sugar syrup adulteration, no artificial additives.",
+    "howToUse": "Drizzle over warm toast, porridge, herbal teas, or stir into warm lemon water.",
+    "storage": "Store at room temperature; natural honey may crystallize gently in winter—warm jar in sunlight to liquefy.",
+    "labelling": {
+      "ingredients": "100% Pure Natural Multiflora Honey",
+      "netWeight": "250g / 500g / 1kg",
+      "bestBefore": "24 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "assam-dust-free-tea",
+    "slug": "assam-dust-free-tea",
+    "name": "Assam Dust-Free CTC Tea",
+    "category": "Honey & Naturals",
+    "categorySlug": "honey-naturals",
+    "type": "Tea",
+    "origin": "Assam Gardens",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 35,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-47-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.47 PM (1).jpeg",
+    "alt": "Beej Assam Dust Free Tea kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-47-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.47 PM (1).jpeg", "label": "Kraft Pouch" },
+      { "webp": "/optimized/1-39-54-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.54 PM.jpeg", "label": "Morning Chai Duo" }
+    ],
+    "variants": [
+      { "size": "250g", "price": 140, "mrp": 165, "sku": "BJ-TEA-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 265, "mrp": 310, "sku": "BJ-TEA-500", "stockStatus": "in_stock" },
+      { "size": "1kg", "price": 510, "mrp": 590, "sku": "BJ-TEA-1000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-ASM-2603",
+    "shortNote": "Strong, malty Assam CTC granules—zero fine dust, rich amber liquor.",
+    "description": "Cleanly graded dust-free Assam CTC tea yielding a bright, full-bodied cup that pairs effortlessly with Beej Green Cardamom and Sonth.",
+    "howToUse": "Simmer 1 tsp per cup with milk, water, and a bruised cardamom pod.",
+    "storage": "Store in an airtight tin away from aromatic spices.",
+    "labelling": {
+      "ingredients": "100% Assam CTC Black Tea",
+      "netWeight": "250g / 500g / 1kg",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "nutrimix-jar",
+    "slug": "nutrimix-jar",
+    "name": "Beej Nutrimix (Nuts, Seeds & Berries)",
+    "category": "Healthy Snacks",
+    "categorySlug": "healthy-snacks",
+    "type": "Trail Mix",
+    "origin": "Curated at Kota",
+    "featured": false,
+    "bestseller": true,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 28,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-47-pm.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.47 PM.jpeg",
+    "alt": "Beej Nutrimix mixed nuts and seeds jar",
+    "gallery": [
+      { "webp": "/optimized/1-39-47-pm.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.47 PM.jpeg", "label": "200g Jar" }
+    ],
+    "variants": [
+      { "size": "200g", "price": 290, "mrp": 340, "sku": "BJ-NTR-200", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 680, "mrp": 790, "sku": "BJ-NTR-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-NTR-2604",
+    "shortNote": "Wholesome daily handful of almonds, cashews, pumpkin seeds & berries.",
+    "description": "Balanced everyday crunch combining roasted and raw nuts, super seeds, and dried berries with zero refined sugar or palm oil.",
+    "howToUse": "Enjoy a handful as an afternoon snack, pre-workout fuel, or yogurt topping.",
+    "storage": "Keep jar tightly closed in a cool spot.",
+    "labelling": {
+      "ingredients": "Almonds, Cashews, Pumpkin Seeds, Sunflower Seeds, Raisins, Cranberries",
+      "netWeight": "200g / 500g",
+      "bestBefore": "6 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "chatak-chana",
+    "slug": "chatak-chana",
+    "name": "Chatak Chana (Roasted Black Gram)",
+    "category": "Healthy Snacks",
+    "categorySlug": "healthy-snacks",
+    "type": "Healthy Snack",
+    "origin": "Rajasthan",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.7,
+    "reviewCount": 19,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-51-pm-1.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.51 PM (1).jpeg",
+    "alt": "Beej Chatak Chana roasted gram 250g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-51-pm-1.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.51 PM (1).jpeg", "label": "250g Pouch" }
+    ],
+    "variants": [
+      { "size": "250g", "price": 130, "mrp": 150, "sku": "BJ-CHN-250", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 245, "mrp": 285, "sku": "BJ-CHN-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-CHN-2603",
+    "shortNote": "Crisp dry-roasted desi kala chana—oil-free, high-protein tea-time crunch.",
+    "description": "Traditional crisp-roasted black chickpeas packed in a resealable kraft pouch for guilt-free crunch at work or on the highway.",
+    "howToUse": "Snack straight from the pouch or toss with chopped onions, tomatoes, lemon, and Chaat Magic.",
+    "storage": "Reseal pouch promptly after use to maintain crispness.",
+    "labelling": {
+      "ingredients": "100% Roasted Bengal Gram (Kala Chana)",
+      "netWeight": "250g / 500g",
+      "bestBefore": "6 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "almonds-jar",
+    "slug": "almonds-jar",
+    "name": "Whole Natural Almonds (Badam)",
+    "category": "Healthy Snacks",
+    "categorySlug": "healthy-snacks",
+    "type": "Nuts",
+    "origin": "Selected Farms",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 31,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-52-pm-3.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.52 PM (3).jpeg",
+    "alt": "Beej Whole Almonds 200g jar with ceramic bowl",
+    "gallery": [
+      { "webp": "/optimized/1-39-52-pm-3.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.52 PM (3).jpeg", "label": "200g Jar" }
+    ],
+    "variants": [
+      { "size": "200g", "price": 260, "mrp": 300, "sku": "BJ-ALM-200", "stockStatus": "in_stock" },
+      { "size": "500g", "price": 610, "mrp": 695, "sku": "BJ-ALM-500", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-ALM-2604",
+    "shortNote": "Crisp, sweet raw almond kernels packed fresh in airtight jars.",
+    "description": "Uniform, crunchy whole almonds free from oil polish or artificial bleaching.",
+    "howToUse": "Soak 5–6 almonds overnight for morning nutrition or slice over kheer and salads.",
+    "storage": "Keep tightly capped in a cool cupboard.",
+    "labelling": {
+      "ingredients": "100% Raw Whole Almonds",
+      "netWeight": "200g / 500g",
+      "bestBefore": "9 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "chilean-walnuts",
+    "slug": "chilean-walnuts",
+    "name": "Chilean Walnut Kernels (Akhrot)",
+    "category": "Healthy Snacks",
+    "categorySlug": "healthy-snacks",
+    "type": "Nuts",
+    "origin": "Chile / Packed in India",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 22,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-55-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.55 PM (2).jpeg",
+    "alt": "Beej Chilean Walnuts 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-55-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.55 PM (2).jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 220, "mrp": 255, "sku": "BJ-WAL-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 520, "mrp": 595, "sku": "BJ-WAL-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-WAL-2603",
+    "shortNote": "Light-amber buttery walnut halves without bitterness.",
+    "description": "Carefully shelled light-amber Chilean walnut kernels with creamy crunch and clean finish.",
+    "howToUse": "Eat daily as brain fuel, fold into brownies, or crush over roasted vegetables.",
+    "storage": "Refrigerate after opening in warm weather for peak freshness.",
+    "labelling": {
+      "ingredients": "100% Walnut Kernels",
+      "netWeight": "100g / 250g",
+      "bestBefore": "6 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "kandhar-kismis",
+    "slug": "kandhar-kismis",
+    "name": "Sundekhani Kandhar Kismis",
+    "category": "Healthy Snacks",
+    "categorySlug": "healthy-snacks",
+    "type": "Dry Fruits",
+    "origin": "Selected Orchards",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 17,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-53-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.53 PM (2).jpeg",
+    "alt": "Beej Sundekhani Kandhar Kismis 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-53-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.53 PM (2).jpeg", "label": "100g Pouch" },
+      { "webp": "/optimized/1-39-47-pm-3.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.47 PM (3).jpeg", "label": "Long Green Raisins" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 150, "mrp": 180, "sku": "BJ-KIS-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 350, "mrp": 410, "sku": "BJ-KIS-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-KIS-2602",
+    "shortNote": "Long, naturally sweet green raisins—no sulphur coating or artificial glaze.",
+    "description": "Plump, elongated Kandhar raisins cured gently for clean caramel sweetness.",
+    "howToUse": "Soak overnight, fold into biryanis and kheer, or pair with nuts.",
+    "storage": "Keep airtight in a cool pantry.",
+    "labelling": {
+      "ingredients": "100% Seedless Green Raisins",
+      "netWeight": "100g / 250g",
+      "bestBefore": "9 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "kabul-anjeer",
+    "slug": "kabul-anjeer",
+    "name": "Chinato Kabul Anjeer (Dried Figs)",
+    "category": "Healthy Snacks",
+    "categorySlug": "healthy-snacks",
+    "type": "Dry Fruits",
+    "origin": "Selected Orchards",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 25,
+    "stockStatus": "in_stock",
+    "image": "/optimized/1-39-51-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.51 PM (2).jpeg",
+    "alt": "Beej Chinato Kabul Anjeer 100g kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-51-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.51 PM (2).jpeg", "label": "100g Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 300, "mrp": 350, "sku": "BJ-ANJ-100", "stockStatus": "in_stock" },
+      { "size": "250g", "price": 710, "mrp": 820, "sku": "BJ-ANJ-250", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": false,
+    "batchCode": "BJ-ANJ-2603",
+    "shortNote": "Tender, honey-sweet sun-dried figs—no added sugar, naturally fibrous.",
+    "description": "Soft, plump Afghani-style dried figs packed cleanly for daily iron and fibre.",
+    "howToUse": "Soak 2 figs in water overnight or simmer in warm milk.",
+    "storage": "Store airtight in a cool, dry place.",
+    "labelling": {
+      "ingredients": "100% Sun-Dried Figs (Anjeer)",
+      "netWeight": "100g / 250g",
+      "bestBefore": "9 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "pecan-nuts",
+    "slug": "pecan-nuts",
+    "name": "Whole Pecan Nuts",
+    "category": "Healthy Snacks",
+    "categorySlug": "healthy-snacks",
+    "type": "Nuts",
+    "origin": "Selected Orchards",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.8,
+    "reviewCount": 9,
+    "stockStatus": "out_of_stock",
+    "image": "/optimized/1-39-54-pm-2.webp",
+    "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.54 PM (2).jpeg",
+    "alt": "Beej Pecan Nuts kraft pouch",
+    "gallery": [
+      { "webp": "/optimized/1-39-54-pm-2.webp", "fallback": "/WhatsApp Image 2026-12-04 at 1.39.54 PM (2).jpeg", "label": "Kraft Pouch" }
+    ],
+    "variants": [
+      { "size": "100g", "price": 320, "mrp": 370, "sku": "BJ-PEC-100", "stockStatus": "out_of_stock" },
+      { "size": "250g", "price": 760, "mrp": 860, "sku": "BJ-PEC-250", "stockStatus": "out_of_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-PEC-2601",
+    "shortNote": "Rich, buttery pecans with warm praline notes (Seasonal harvest).",
+    "description": "Whole gourmet pecan nuts with naturally sweet, white-chocolate-like richness.",
+    "howToUse": "Enjoy raw, lightly roasted, or chopped over oatmeal and desserts.",
+    "storage": "Refrigerate after opening.",
+    "labelling": {
+      "ingredients": "100% Pecan Nuts",
+      "netWeight": "100g / 250g",
+      "bestBefore": "6 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "heritage-gift-box",
+    "slug": "heritage-gift-box",
+    "name": "Heritage Spice Gift Box (5-Pack Set)",
+    "category": "Gift Collections",
+    "categorySlug": "gift-collections",
+    "type": "Gift Box",
+    "origin": "Kota Facility Curated",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 5.0,
+    "reviewCount": 11,
+    "stockStatus": "in_stock",
+    "image": null,
+    "fallbackImage": null,
+    "imageComingSoon": true,
+    "alt": "Heritage Spice Gift Box — Image coming soon",
+    "gallery": [],
+    "variants": [
+      { "size": "500g Gift Box", "price": 650, "mrp": 750, "sku": "BJ-GFT-500", "stockStatus": "in_stock" },
+      { "size": "1kg Corporate Box", "price": 1250, "mrp": 1450, "sku": "BJ-GFT-1000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-GFT-2604",
+    "shortNote": "Curated festive box featuring Haldi, Mirch, Dhania, Jeera & Garam Masala.",
+    "description": "Thoughtful farm-to-kitchen gift hamper crafted for Diwali, weddings, housewarmings, and corporate gifting.",
+    "howToUse": "Includes five traceable everyday essentials ready for any kitchen shelf.",
+    "storage": "Store sealed box in a cool, dry space.",
+    "labelling": {
+      "ingredients": "Lakadong Haldi, Red Chilli Powder, Kota Coriander Powder, Rajasthan Cumin, Garam Masala",
+      "netWeight": "5 x 100g / 5 x 200g",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  },
+  {
+    "id": "horeca-kitchen-bulk",
+    "slug": "horeca-kitchen-bulk",
+    "name": "HoReCa Bulk Spice Master Pack",
+    "category": "HoReCa & Bulk",
+    "categorySlug": "horeca-bulk",
+    "type": "Bulk Pack",
+    "origin": "Arandkhera Plant, Kota",
+    "featured": false,
+    "bestseller": false,
+    "published": true,
+    "rating": 4.9,
+    "reviewCount": 14,
+    "stockStatus": "in_stock",
+    "image": null,
+    "fallbackImage": null,
+    "imageComingSoon": true,
+    "alt": "HoReCa Bulk Spice Master Pack — Image coming soon",
+    "gallery": [],
+    "variants": [
+      { "size": "1kg", "price": 450, "mrp": 520, "sku": "BJ-HRC-1000", "stockStatus": "in_stock" },
+      { "size": "5kg Bulk", "price": 2100, "mrp": 2450, "sku": "BJ-HRC-5000", "stockStatus": "in_stock" }
+    ],
+    "priceIsEditablePlaceholder": true,
+    "batchCode": "BJ-HRC-2604",
+    "shortNote": "Food-service bulk bags for restaurants, caterers, and cloud kitchens.",
+    "description": "Batch-consistent bulk spices directly from our Arandkhera, Kota plant—built for professional kitchens needing reliable potency and zero fillers.",
+    "howToUse": "Available across Turmeric, Red Chilli, Coriander, Cumin, and Garam Masala—contact our B2B desk for custom quotes.",
+    "storage": "Store in food-grade dry bins away from kitchen steam.",
+    "labelling": {
+      "ingredients": "Single-origin whole or ground spices as specified per SKU",
+      "netWeight": "1kg / 5kg",
+      "bestBefore": "12 months from packaging",
+      "fssai": "1082XXXXXXXXXX (Placeholder — confirm before launch)"
+    }
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "regionalStories": [
+    {
+      "id": "kota-coriander",
+      "regionTag": "KOTA, RAJASTHAN",
+      "title": "Kota Coriander",
+      "subtitle": "Citrusy, sweet-nutty whole dhania from the Hadoti plains.",
+      "description": "Kota's black soil and dry harvest winds yield plump, aromatic coriander seeds—cleaned and milled gently right next door at our Arandkhera facility.",
+      "image": "/optimized/1-39-46-pm-2.webp",
+      "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.46 PM (2).jpeg",
+      "alt": "Beej Kota Coriander Whole Dhania 100g pouch",
+      "productSlug": "kota-coriander-whole"
+    },
+    {
+      "id": "rajasthan-cumin",
+      "regionTag": "WESTERN RAJASTHAN",
+      "title": "Rajasthan Cumin",
+      "subtitle": "Warm, oil-rich jeera grown with pesticide-free discipline.",
+      "description": "Arid sunshine concentrates cumin's essential oils. Every lot is machine-graded to remove dust and stalks before it reaches your tadka pan.",
+      "image": "/optimized/1-39-50-pm-3.webp",
+      "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.50 PM (3).jpeg",
+      "alt": "Beej Pesticide Free Cumin 250g pouch",
+      "productSlug": "rajasthan-cumin"
+    },
+    {
+      "id": "nagaur-fenugreek",
+      "regionTag": "NAGAUR, RAJASTHAN",
+      "title": "Nagaur Fenugreek",
+      "subtitle": "Iconic golden methi dana treasured for crisp bittersweet depth.",
+      "description": "Nagaur's mineral-rich soil produces distinctively fragrant fenugreek—unpolished, sun-cured, and packed cleanly for everyday Indian kitchens.",
+      "image": "/optimized/1-39-43-pm-2.webp",
+      "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.43 PM (2).jpeg",
+      "alt": "Beej Fenugreek Maythi 100g pouch",
+      "productSlug": "nagaur-fenugreek"
+    },
+    {
+      "id": "sangli-turmeric",
+      "regionTag": "SANGLI, MAHARASHTRA",
+      "title": "Sangli Turmeric",
+      "subtitle": "Traditional golden haldi known for bright colour & earthy warmth.",
+      "description": "Renowned across India for centuries of turmeric cultivation—sun-cured rhizomes prized for balanced warmth across everyday dals and curries.",
+      "image": "/optimized/1-39-52-pm-1.webp",
+      "fallbackImage": "/WhatsApp Image 2026-12-04 at 1.39.52 PM (1).jpeg",
+      "alt": "Beej Turmeric Powder 250g kraft pouch",
+      "productSlug": "lakadong-haldi"
+    }
+  ],
+  "commitments": [
+    {
+      "id": "environment",
+      "title": "Environment",
+      "line": "Supporting IPM, bio-inputs, and recyclable-conscious minimal processing (Editable)."
+    },
+    {
+      "id": "farmers",
+      "title": "Farmers",
+      "line": "Near-direct buyback, field training, and timely fair payouts before pickup (Editable)."
+    },
+    {
+      "id": "consumers",
+      "title": "Consumers",
+      "line": "Pure spices with batch traceability—zero artificial dyes or hidden fillers (Editable)."
+    },
+    {
+      "id": "inclusive",
+      "title": "Inclusive Growth",
+      "line": "Rural jobs at Arandkhera, Kota and accessible retail & micro-business paths (Editable)."
+    }
+  ],
+  "founderStory": {
+    "eyebrow": "ROOTED IN AGRICULTURE",
+    "headline": "Every spice has a story—starting with the farmer who sowed the seed.",
+    "body": "Beej Spices began with a simple observation: India grows some of the world's finest spices, yet most kitchens receive anonymous, over-processed powders far removed from the farm. By training partner farmers in Integrated Pest Management, paying fair premiums, and running our own minimal-processing facility in Arandkhera Village, Kota, we keep quality, traceability, and rural livelihoods connected under one roof.",
+    "founderNote": "Founder portrait & farm field photography — Image coming soon (replace placeholder when client supplies portraits).",
+    "image": null
+  },
+  "customerReviews": [
+    {
+      "id": "rev-1",
+      "name": "Meera Nair",
+      "city": "Gurugram",
+      "product": "Lakadong Haldi",
+      "quote": "The moment you open the pouch, the earthy haldi aroma fills the kitchen. Even half a spoon gives our dal a rich, natural golden colour.",
+      "isPlaceholder": true
+    },
+    {
+      "id": "rev-2",
+      "name": "Rajesh Sharma",
+      "city": "Kota",
+      "product": "Kota Coriander & Red Chilli",
+      "quote": "Clean, vibrant, and honest. It reminds me of spices freshly ground at home—no harshness, only real flavour.",
+      "isPlaceholder": true
+    },
+    {
+      "id": "rev-3",
+      "name": "Ananya Verma",
+      "city": "South Delhi",
+      "product": "Homestyle Garam Masala",
+      "quote": "Visited the Sector 31 store on our drive back from Jaipur and picked up the whole range. Consistent aroma in every single pack.",
+      "isPlaceholder": true
+    }
+  ],
+  "stores": [
+    {
+      "id": "flagship-gurugram",
+      "badge": "FLAGSHIP STORE",
+      "name": "Beej Spices Flagship Store — Gurugram",
+      "address": "Sector 31, NH-48 (Delhi–Jaipur Highway), Gurugram, Haryana",
+      "highlights": [
+        "Right on NH-48 (Delhi–Jaipur Highway)",
+        "Ample parking — convenient highway stopover",
+        "Approx. 20–25 minutes from IGI Airport"
+      ],
+      "hours": "Open Daily • Timings placeholder (confirm with client)",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sector+31+NH-48+Gurugram+Haryana"
+    },
+    {
+      "id": "kota-plant",
+      "badge": "PROCESSING FACILITY",
+      "name": "Arandkhera Village Processing Facility",
+      "address": "Arandkhera Village, Kota, Rajasthan",
+      "highlights": [
+        "Cleaning, grading, grinding, blending & packing",
+        "Direct farm buyback hub for Rajasthan growers",
+        "Generates local rural employment"
+      ],
+      "hours": "B2B & plant visits by appointment",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arandkhera+Kota+Rajasthan"
+    }
+  ],
+  "retailCities": ["Gurugram", "Manesar", "Rewari", "Kota"],
+  "onlineChannels": [
+    { "name": "Blinkit", "note": "Quick-commerce delivery in minutes", "href": "https://blinkit.com" },
+    { "name": "Amazon", "note": "Pan-India doorstep delivery", "href": "https://www.amazon.in" },
+    { "name": "Flipkart", "note": "Pan-India doorstep delivery", "href": "https://www.flipkart.com" }
+  ]
+}

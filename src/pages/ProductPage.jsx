@@ -1,260 +1,353 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import {
   ArrowLeft,
+  Star,
   Plus,
   Minus,
   ShoppingBag,
-  MapPin,
   ShieldCheck,
-  ExternalLink,
+  MapPin,
+  Truck,
   Sprout,
 } from 'lucide-react';
-import { getProductBySlug, productsData } from '../data/productsData';
-import { images } from '../data/images';
-import { PackMockup } from '../components/SpiceArtwork';
-import { SmartImage } from '../components/SmartImage';
-import { SwipeCarousel } from '../components/SwipeCarousel';
+import productsData from '../data/products.json';
+import { siteConfig } from '../config/site.config';
+import {
+  getPublishedProducts,
+  getDefaultVariant,
+  formatINR,
+  checkPinServiceability,
+} from '../utils/ecommerce';
+import { usePageSeo, buildBreadcrumbSchema } from '../utils/seo';
+import { MediaFrame } from '../components/MediaFrame';
+import { ProductCard } from '../components/ProductCard';
 import { useCart } from '../context/CartContext';
 
-const TABS = ['Description', 'How to use', 'Storage', 'Reviews'];
+const TABS = ['Description', 'How to Use', 'Storage', 'Food Labelling'];
 
 export function ProductPage() {
   const { slug } = useParams();
-  const product = getProductBySlug(slug) || productsData[0];
-  const { addToCart } = useCart();
+  const { addToCart, pinCode, setPinCode } = useCart();
 
-  const [activeMedia, setActiveMedia] = useState('pack'); // 'pack' | 'photo'
-  const [selectedSize, setSelectedSize] = useState(product.defaultSize);
+  const published = useMemo(() => getPublishedProducts(productsData), []);
+  const product = published.find((p) => p.slug === slug) || published[0];
+
+  const [selectedVariant, setSelectedVariant] = useState(() => getDefaultVariant(product));
+  const [activeImgIdx, setActiveImgIdx] = useState(0);
   const [quantity, setQuantity] = useState(1);
   const [activeTab, setActiveTab] = useState('Description');
+  const [pinInput, setPinInput] = useState(pinCode || '');
+  const [pinCheckResult, setPinCheckResult] = useState(null);
 
   useEffect(() => {
-    setSelectedSize(product.defaultSize);
+    setSelectedVariant(getDefaultVariant(product));
+    setActiveImgIdx(0);
     setQuantity(1);
-    setActiveMedia('pack');
     setActiveTab('Description');
-    document.title = `${product.name} — BEEJ SPICES | Farm-to-Kitchen`;
+    window.scrollTo(0, 0);
   }, [product]);
 
-  const spicePhoto = images[product.imageKey] || images.heroSpices;
-  const related = productsData.filter((p) => p.id !== product.id).slice(0, 4);
+  const gallery = product.gallery?.length
+    ? product.gallery
+    : product.image
+      ? [{ webp: product.image, fallback: product.fallbackImage, label: product.name }]
+      : [];
 
-  const productSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: `${product.name} — Beej Spices`,
-    description: product.description,
-    brand: { '@type': 'Brand', name: 'Beej Spices' },
-    category: product.category,
-    image: spicePhoto.url,
+  const activeMedia = gallery[activeImgIdx] || null;
+  const isOut =
+    product.stockStatus === 'out_of_stock' ||
+    selectedVariant.stockStatus === 'out_of_stock';
+  const isLow =
+    !isOut &&
+    (product.stockStatus === 'low_stock' ||
+      selectedVariant.stockStatus === 'low_stock');
+
+  usePageSeo({
+    title: `${product.name} (${selectedVariant.size})`,
+    description: product.shortNote || product.description,
+    path: `/product/${product.slug}`,
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: product.name,
+        description: product.description,
+        sku: selectedVariant.sku,
+        image: product.image ? `${siteConfig.brand.url}${product.image}` : undefined,
+        brand: { '@type': 'Brand', name: 'Beej Spices' },
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'INR',
+          price: selectedVariant.price,
+          availability: isOut
+            ? 'https://schema.org/OutOfStock'
+            : 'https://schema.org/InStock',
+          url: `${siteConfig.brand.url}/product/${product.slug}`,
+        },
+      },
+      buildBreadcrumbSchema([
+        { name: 'Home', path: '/' },
+        { name: 'Shop', path: '/shop' },
+        { name: product.category, path: `/shop/${product.categorySlug}` },
+        { name: product.name, path: `/product/${product.slug}` },
+      ]),
+    ],
+  });
+
+  const handlePinCheck = (e) => {
+    e.preventDefault();
+    const res = checkPinServiceability(pinInput, selectedVariant.price * quantity);
+    setPinCheckResult(res);
+    if (res.valid) setPinCode(res.pin);
   };
 
+  const related = published
+    .filter((p) => p.id !== product.id && p.categorySlug === product.categorySlug)
+    .concat(published.filter((p) => p.id !== product.id && p.categorySlug !== product.categorySlug))
+    .slice(0, 4);
+
   return (
-    <main className="pt-28 sm:pt-32 pb-20 bg-cream min-h-screen">
-      {/* Product JSON-LD */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
-      />
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main className="bg-ivory texture-paper min-h-screen py-8 sm:py-12">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb */}
-        <Link
-          to="/shop"
-          className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-soil/75 hover:text-chilli mb-6"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Spice Shop
-        </Link>
+        <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-2 text-xs font-medium text-ink-muted">
+          <Link to="/shop" className="inline-flex items-center gap-1.5 text-forest font-semibold hover:text-terracotta">
+            <ArrowLeft className="w-4 h-4" /> Shop
+          </Link>
+          <span>/</span>
+          <Link to={`/shop/${product.categorySlug}`} className="hover:text-forest">
+            {product.category}
+          </Link>
+          <span>/</span>
+          <span className="text-ink">{product.name}</span>
+        </nav>
 
-        {/* Main 2-Col Product Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-          {/* Left: Gallery */}
-          <div className="lg:col-span-6 space-y-4">
-            <div className="rounded-3xl bg-sand/75 border border-soil/10 aspect-[4/3] sm:aspect-square flex items-center justify-center overflow-hidden relative p-6">
-              {activeMedia === 'pack' ? (
-                <PackMockup
-                  name={product.name}
-                  hindiName={product.hindiName}
-                  size={selectedSize}
-                  packBg={product.packBg}
-                  packText={product.packText}
-                  accentColor={product.accentColor}
-                  packType={product.packType}
-                  className="w-56 h-72 sm:w-72 sm:h-96 drop-shadow-xl"
-                />
-              ) : (
-                <SmartImage
-                  src={spicePhoto.url}
-                  alt={spicePhoto.alt}
-                  className="absolute inset-0 w-full h-full"
-                />
-              )}
-            </div>
+          {/* Left: Product Gallery */}
+          <div className="lg:col-span-6 space-y-3">
+            <MediaFrame
+              src={activeMedia?.webp || null}
+              fallbackSrc={activeMedia?.fallback || null}
+              alt={product.alt || product.name}
+              placeholderLabel="Image coming soon"
+              aspect="aspect-[4/5] sm:aspect-square"
+              rounded="rounded-[16px]"
+              priority={true}
+              className="shadow-card"
+            />
 
-            {/* Thumbnail Switcher */}
-            <div className="grid grid-cols-2 gap-3">
-              <button
-                type="button"
-                onClick={() => setActiveMedia('pack')}
-                className={`p-3 rounded-2xl border-2 text-xs font-bold flex items-center justify-center gap-2 transition-colors ${
-                  activeMedia === 'pack'
-                    ? 'border-chilli bg-sand text-soil'
-                    : 'border-soil/10 bg-cream text-soil/70 hover:border-soil/30'
-                }`}
-              >
-                Pack Mockup View
-              </button>
-              <button
-                type="button"
-                onClick={() => setActiveMedia('photo')}
-                className={`p-3 rounded-2xl border-2 text-xs font-bold flex items-center justify-center gap-2 transition-colors ${
-                  activeMedia === 'photo'
-                    ? 'border-chilli bg-sand text-soil'
-                    : 'border-soil/10 bg-cream text-soil/70 hover:border-soil/30'
-                }`}
-              >
-                Raw Spice Close-Up
-              </button>
-            </div>
-          </div>
-
-          {/* Right: Details & Purchase Controls */}
-          <div className="lg:col-span-6 space-y-6">
-            <div>
-              <div className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-widest text-cardamom mb-2">
-                <span>{product.category}</span>
-                <span>•</span>
-                <span className="font-devanagari text-sm normal-case text-soil/75">
-                  {product.hindiName}
-                </span>
-              </div>
-              <h1 className="heading-xl font-serif font-bold text-soil">
-                {product.name}
-              </h1>
-              <p className="mt-2.5 text-base text-soil/80 leading-relaxed">
-                {product.tasteAndUse}
-              </p>
-            </div>
-
-            {/* Price Placeholder */}
-            <div className="flex items-baseline gap-3 pb-4 border-b border-soil/10">
-              <span className="font-serif font-bold text-3xl text-chilli">
-                {product.priceDisplay}
-              </span>
-              <span className="text-xs text-soil/60">
-                Editable price placeholder • Pack size: {selectedSize}
-              </span>
-            </div>
-
-            {/* Pack Size Selector */}
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-soil/70 mb-2.5">
-                Select Pack Size
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {product.packSizes.map((sz) => (
+            {gallery.length > 1 && (
+              <div className="flex gap-3">
+                {gallery.map((g, idx) => (
                   <button
-                    key={sz}
+                    key={g.webp}
                     type="button"
-                    onClick={() => setSelectedSize(sz)}
-                    className={`tap-target px-4 py-2 rounded-full text-sm font-bold border transition-all ${
-                      selectedSize === sz
-                        ? 'bg-soil text-cream border-soil'
-                        : 'bg-sand/70 text-soil border-soil/15 hover:border-soil'
+                    onClick={() => setActiveImgIdx(idx)}
+                    className={`w-20 h-20 rounded-[12px] overflow-hidden border-2 bg-white transition-all ${
+                      activeImgIdx === idx ? 'border-forest' : 'border-forest/15 opacity-75 hover:opacity-100'
                     }`}
                   >
-                    {sz}
+                    <img
+                      src={g.webp}
+                      alt={g.label}
+                      width={80}
+                      height={80}
+                      className="w-full h-full object-cover"
+                    />
                   </button>
                 ))}
               </div>
+            )}
+          </div>
+
+          {/* Right: Purchase & Compliance Info */}
+          <div className="lg:col-span-6 space-y-5">
+            <div>
+              <div className="flex flex-wrap items-center gap-2.5 text-xs font-bold uppercase tracking-wider text-sage mb-1.5">
+                <span>{product.category}</span>
+                <span>•</span>
+                <span>Origin: {product.origin}</span>
+              </div>
+              <h1 className="heading-xl font-serif text-forest">{product.name}</h1>
+
+              <div className="mt-2 flex items-center gap-3 text-xs">
+                <span className="inline-flex items-center gap-1 font-bold text-ink">
+                  <Star className="w-4 h-4 fill-turmeric text-turmeric" />
+                  {product.rating?.toFixed(1)} ({product.reviewCount} reviews)
+                </span>
+                <span className="text-ink-subtle">SKU: {selectedVariant.sku}</span>
+              </div>
+              <p className="mt-3 text-sm sm:text-base text-ink-muted leading-relaxed">
+                {product.shortNote}
+              </p>
             </div>
 
-            {/* Quantity + CTAs */}
-            <div className="space-y-3">
-              <div className="flex flex-wrap items-center gap-3">
-                <div className="inline-flex items-center rounded-full border border-soil/20 bg-sand/60">
-                  <button
-                    type="button"
-                    onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                    aria-label="Decrease quantity"
-                    className="tap-target w-11 h-11 inline-flex items-center justify-center hover:text-chilli"
-                  >
-                    <Minus className="w-4 h-4" />
-                  </button>
-                  <span className="w-8 text-center font-bold text-base">
-                    {quantity}
+            {/* Price & Stock */}
+            <div className="pb-4 border-b border-forest/12 flex flex-wrap items-baseline justify-between gap-3">
+              <div className="flex items-baseline gap-2.5">
+                <span className="font-serif font-bold text-3xl text-forest">
+                  {formatINR(selectedVariant.price)}
+                </span>
+                {selectedVariant.mrp > selectedVariant.price && (
+                  <span className="text-sm text-ink-subtle line-through">
+                    {formatINR(selectedVariant.mrp)}
                   </span>
-                  <button
-                    type="button"
-                    onClick={() => setQuantity((q) => q + 1)}
-                    aria-label="Increase quantity"
-                    className="tap-target w-11 h-11 inline-flex items-center justify-center hover:text-chilli"
-                  >
-                    <Plus className="w-4 h-4" />
-                  </button>
-                </div>
+                )}
+                <span className="text-xs text-ink-muted">
+                  (Incl. of all taxes)
+                </span>
+              </div>
+              {isOut ? (
+                <span className="px-3 py-1 rounded-full bg-terracotta/15 text-terracotta text-xs font-bold">
+                  Out of stock
+                </span>
+              ) : isLow ? (
+                <span className="px-3 py-1 rounded-full bg-turmeric/20 text-soil-dark text-xs font-bold">
+                  Low stock — order soon
+                </span>
+              ) : (
+                <span className="px-3 py-1 rounded-full bg-sage-soft text-forest text-xs font-bold">
+                  In stock
+                </span>
+              )}
+            </div>
 
+            {product.priceIsEditablePlaceholder && (
+              <p className="text-[11px] text-soil bg-ivory-warm px-3 py-1.5 rounded-lg border border-forest/10">
+                Note: Price shown is an editable catalog placeholder pending final MRP confirmation.
+              </p>
+            )}
+
+            {/* Pack Size Selector */}
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider text-ink-muted mb-2">
+                Pack Size: <span className="text-forest">{selectedVariant.size}</span>
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {product.variants.map((v) => {
+                  const active = v.size === selectedVariant.size;
+                  return (
+                    <button
+                      key={v.size}
+                      type="button"
+                      onClick={() => setSelectedVariant(v)}
+                      className={`tap-target px-4 py-2 rounded-full text-sm font-semibold border transition-colors ${
+                        active
+                          ? 'bg-forest text-ivory border-forest'
+                          : 'bg-white text-ink border-forest/15 hover:border-forest/45'
+                      }`}
+                    >
+                      {v.size} — {formatINR(v.price)}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Quantity + Actions */}
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <div className="inline-flex items-center rounded-full border border-forest/20 bg-white">
                 <button
                   type="button"
-                  onClick={() => addToCart(product, selectedSize, quantity, false)}
-                  className="tap-target flex-1 min-w-[160px] inline-flex items-center justify-center gap-2 rounded-full bg-turmeric text-soil font-bold text-sm sm:text-base py-3.5 px-6 hover:bg-turmeric-light active:scale-95 transition-all"
+                  onClick={() => setQuantity((q) => Math.max(1, q - 1))}
+                  aria-label="Decrease quantity"
+                  className="tap-target w-11 h-11 inline-flex items-center justify-center hover:text-forest"
                 >
-                  <ShoppingBag className="w-4 h-4" />
-                  Add to cart
+                  <Minus className="w-4 h-4" />
                 </button>
-
+                <span className="w-8 text-center font-bold text-sm">{quantity}</span>
                 <button
                   type="button"
-                  onClick={() => addToCart(product, selectedSize, quantity, true)}
-                  className="tap-target inline-flex items-center justify-center rounded-full bg-chilli text-cream font-bold text-sm sm:text-base py-3.5 px-6 hover:bg-chilli-dark active:scale-95 transition-all"
+                  onClick={() => setQuantity((q) => q + 1)}
+                  aria-label="Increase quantity"
+                  className="tap-target w-11 h-11 inline-flex items-center justify-center hover:text-forest"
+                >
+                  <Plus className="w-4 h-4" />
+                </button>
+              </div>
+
+              <button
+                type="button"
+                disabled={isOut}
+                onClick={() => addToCart(product, selectedVariant, quantity, false)}
+                className={`tap-target flex-1 min-w-[160px] inline-flex items-center justify-center gap-2 rounded-full font-bold text-sm py-3.5 px-6 transition-colors ${
+                  isOut
+                    ? 'bg-ivory-warm text-ink-subtle cursor-not-allowed border border-forest/10'
+                    : 'bg-forest text-ivory hover:bg-forest-deep'
+                }`}
+              >
+                <ShoppingBag className="w-4 h-4" />
+                <span>{isOut ? 'Out of stock' : 'Add to bag'}</span>
+              </button>
+
+              {!isOut && (
+                <button
+                  type="button"
+                  onClick={() => addToCart(product, selectedVariant, quantity, true)}
+                  className="tap-target inline-flex items-center justify-center rounded-full border border-forest text-forest font-bold text-sm py-3.5 px-6 hover:bg-ivory-warm transition-colors"
                 >
                   Buy now
                 </button>
-              </div>
-
-              <a
-                href={product.blinkitUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-soil/75 hover:text-chilli pt-1"
-              >
-                Need it in minutes? Buy on Blinkit
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
+              )}
             </div>
 
-            {/* Origin / Traceability Card */}
-            <div className="rounded-2xl bg-cardamom text-cream p-5 space-y-2 border border-cardamom-light/30">
-              <div className="flex items-center gap-2 text-turmeric text-xs font-bold uppercase tracking-widest">
-                <Sprout className="w-4 h-4" />
-                ORIGIN & TRACEABILITY
-              </div>
-              <p className="font-serif font-semibold text-lg leading-snug">
-                Grown by farmers near Kota, processed at Arandkhera
+            {/* PIN Code Delivery Check */}
+            <div className="rounded-[14px] bg-white border border-forest/12 p-4 space-y-2.5">
+              <p className="text-xs font-bold uppercase tracking-wider text-forest flex items-center gap-1.5">
+                <Truck className="w-4 h-4" />
+                <span>Check delivery & shipping</span>
               </p>
-              <p className="text-xs sm:text-sm text-cream/85 leading-relaxed">
-                {product.origin}
-              </p>
-              <div className="flex flex-wrap gap-3 pt-1 text-[11px] text-cream/85 font-medium">
-                <span className="inline-flex items-center gap-1">
-                  <ShieldCheck className="w-3.5 h-3.5 text-turmeric" />
-                  No added colours
-                </span>
-                <span className="inline-flex items-center gap-1">
-                  <MapPin className="w-3.5 h-3.5 text-turmeric" />
-                  Arandkhera Village, Kota
-                </span>
-              </div>
+              <form onSubmit={handlePinCheck} className="flex gap-2">
+                <input
+                  type="text"
+                  maxLength={6}
+                  inputMode="numeric"
+                  value={pinInput}
+                  onChange={(e) => setPinInput(e.target.value)}
+                  placeholder="Enter 6-digit PIN (e.g. 122001)"
+                  aria-label="Delivery PIN code"
+                  className="flex-1 rounded-full bg-ivory border border-forest/15 px-4 py-2 text-xs sm:text-sm focus:outline-none focus:border-forest"
+                />
+                <button
+                  type="submit"
+                  className="px-4 py-2 rounded-full bg-forest text-ivory text-xs font-bold hover:bg-forest-deep"
+                >
+                  Check
+                </button>
+              </form>
+              {pinCheckResult && (
+                <p className={`text-xs font-medium ${pinCheckResult.serviceable ? 'text-forest' : 'text-terracotta'}`}>
+                  {pinCheckResult.message}{' '}
+                  {pinCheckResult.serviceable && (
+                    <span>
+                      Shipping: {pinCheckResult.isFreeShipping ? 'FREE' : formatINR(pinCheckResult.shippingCharge)}.
+                    </span>
+                  )}
+                </p>
+              )}
             </div>
 
-            {/* Tabs (Horizontally scrollable chip row on mobile) */}
+            {/* Origin & Traceability Banner */}
+            <div className="rounded-[14px] bg-forest text-ivory p-4 space-y-1.5">
+              <div className="flex items-center justify-between text-xs font-bold text-gold">
+                <span className="inline-flex items-center gap-1.5">
+                  <Sprout className="w-4 h-4" />
+                  BATCH TRACEABILITY
+                </span>
+                <span>Code: {product.batchCode}</span>
+              </div>
+              <p className="text-xs text-ivory/85 leading-relaxed">
+                Minimally processed at Arandkhera Village, Kota. No added colours, preservatives, or artificial flavours.
+              </p>
+              <Link to="/traceability" className="inline-block text-xs font-bold text-gold-light hover:underline pt-0.5">
+                Verify batch journey →
+              </Link>
+            </div>
+
+            {/* Product Details & Food Labelling Tabs */}
             <div className="pt-2">
-              <div
-                className="flex items-center gap-2 overflow-x-auto no-scrollbar border-b border-soil/15 pb-3"
-                role="tablist"
-              >
+              <div className="flex gap-2 overflow-x-auto no-scrollbar border-b border-forest/12 pb-3" role="tablist">
                 {TABS.map((tab) => (
                   <button
                     key={tab}
@@ -262,10 +355,10 @@ export function ProductPage() {
                     role="tab"
                     aria-selected={activeTab === tab}
                     onClick={() => setActiveTab(tab)}
-                    className={`shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-colors ${
+                    className={`shrink-0 px-4 py-2 rounded-full text-xs font-bold transition-colors ${
                       activeTab === tab
-                        ? 'bg-soil text-cream'
-                        : 'bg-sand/70 text-soil/75 hover:bg-sand'
+                        ? 'bg-forest text-ivory'
+                        : 'bg-white text-ink-muted border border-forest/10 hover:text-forest'
                     }`}
                   >
                     {tab}
@@ -273,23 +366,21 @@ export function ProductPage() {
                 ))}
               </div>
 
-              <div className="pt-4 text-sm sm:text-base text-soil/80 leading-relaxed min-h-[100px]">
+              <div className="pt-4 text-sm text-ink-muted leading-relaxed">
                 {activeTab === 'Description' && <p>{product.description}</p>}
-                {activeTab === 'How to use' && <p>{product.howToUse}</p>}
+                {activeTab === 'How to Use' && <p>{product.howToUse}</p>}
                 {activeTab === 'Storage' && <p>{product.storage}</p>}
-                {activeTab === 'Reviews' && (
-                  <div className="space-y-3">
-                    {product.reviews.map((rev, idx) => (
-                      <div
-                        key={idx}
-                        className="p-4 rounded-2xl bg-sand/60 border border-soil/10"
-                      >
-                        <p className="text-sm text-soil">“{rev.text}”</p>
-                        <p className="text-xs font-bold text-soil/65 mt-1.5">
-                          — {rev.author}, {rev.city}
-                        </p>
-                      </div>
-                    ))}
+                {activeTab === 'Food Labelling' && (
+                  <div className="rounded-[12px] bg-white border border-forest/10 p-4 space-y-2 text-xs">
+                    <div className="flex items-center gap-1.5 font-bold text-forest mb-1">
+                      <ShieldCheck className="w-4 h-4" />
+                      <span>Regulatory & Food Labelling Disclosure (Editable)</span>
+                    </div>
+                    <p><strong className="text-ink">Ingredients:</strong> {product.labelling?.ingredients}</p>
+                    <p><strong className="text-ink">Net Weight Options:</strong> {product.labelling?.netWeight}</p>
+                    <p><strong className="text-ink">Best Before:</strong> {product.labelling?.bestBefore}</p>
+                    <p><strong className="text-ink">FSSAI Licence No.:</strong> {product.labelling?.fssai || siteConfig.compliance.fssaiNumber}</p>
+                    <p className="inline-flex items-center gap-1"><MapPin className="w-3.5 h-3.5 text-forest" /> Packed at {siteConfig.compliance.packedAt} · Marketed by {siteConfig.compliance.marketedBy}</p>
                   </div>
                 )}
               </div>
@@ -297,78 +388,20 @@ export function ProductPage() {
           </div>
         </div>
 
-        {/* Related Spices Carousel */}
-        <section className="mt-16 sm:mt-24 pt-12 border-t border-soil/10">
-          <div className="flex items-end justify-between gap-4 mb-8">
+        {/* Related Products */}
+        <section className="mt-16 pt-12 border-t border-forest/12">
+          <div className="flex items-end justify-between gap-4 mb-7">
             <div>
-              <p className="eyebrow-label text-chilli mb-1">PAIR WITH</p>
-              <h2 className="heading-lg font-serif font-bold text-soil">
-                More From the Spice Rack
-              </h2>
+              <p className="eyebrow text-soil mb-1">Pair With</p>
+              <h2 className="heading-lg font-serif text-forest">More from Beej</h2>
             </div>
-            <Link
-              to="/shop"
-              className="text-sm font-bold text-chilli hover:underline"
-            >
+            <Link to="/shop" className="text-sm font-bold text-forest hover:text-terracotta">
               View all →
             </Link>
           </div>
-
-          {/* Mobile: Swipe Carousel */}
-          <div className="md:hidden">
-            <SwipeCarousel itemCount={related.length} ariaLabel="Related spices">
-              {related.map((p) => (
-                <Link
-                  key={p.id}
-                  to={`/product/${p.slug}`}
-                  className="snap-card rounded-3xl bg-sand/65 border border-soil/10 p-5 flex flex-col items-center text-center"
-                >
-                  <PackMockup
-                    name={p.name}
-                    hindiName={p.hindiName}
-                    size={p.defaultSize}
-                    packBg={p.packBg}
-                    packText={p.packText}
-                    accentColor={p.accentColor}
-                    packType={p.packType}
-                    className="w-32 h-40 mb-3"
-                  />
-                  <h3 className="font-serif font-bold text-lg text-soil">
-                    {p.name}
-                  </h3>
-                  <span className="text-sm font-bold text-chilli mt-1">
-                    {p.priceDisplay}
-                  </span>
-                </Link>
-              ))}
-            </SwipeCarousel>
-          </div>
-
-          {/* Desktop: 4-Col Grid */}
-          <div className="hidden md:grid md:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {related.map((p) => (
-              <Link
-                key={p.id}
-                to={`/product/${p.slug}`}
-                className="group rounded-3xl bg-sand/65 border border-soil/10 p-5 flex flex-col items-center text-center hover:border-chilli/40 hover:-translate-y-1 transition-all"
-              >
-                <PackMockup
-                  name={p.name}
-                  hindiName={p.hindiName}
-                  size={p.defaultSize}
-                  packBg={p.packBg}
-                  packText={p.packText}
-                  accentColor={p.accentColor}
-                  packType={p.packType}
-                  className="w-36 h-44 mb-3 transition-transform group-hover:-rotate-2"
-                />
-                <h3 className="font-serif font-bold text-lg text-soil group-hover:text-chilli">
-                  {p.name}
-                </h3>
-                <span className="text-sm font-bold text-chilli mt-1">
-                  {p.priceDisplay}
-                </span>
-              </Link>
+              <ProductCard key={p.id} product={p} />
             ))}
           </div>
         </section>
