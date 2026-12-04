@@ -34,8 +34,10 @@
 }
 
 /* Light paper / jute grain texture on ivory surfaces */
-.texture-paper {
-  position: relative;
+@layer components {
+  .texture-paper {
+    position: relative;
+  }
 }
 
 .texture-paper::before {
