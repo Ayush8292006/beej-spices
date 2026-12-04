@@ -53,6 +53,35 @@ function AppShell() {
     initAnalyticsDeferred();
   }, []);
 
+  // Prevent body scroll while splash is shown
+  useEffect(() => {
+    let splashSeen = true;
+    try {
+      splashSeen = !!sessionStorage.getItem('beej_welcome_seen_v1');
+    } catch {
+      splashSeen = true;
+    }
+
+    if (!splashSeen) {
+      document.body.style.overflow = 'hidden';
+      const observer = setInterval(() => {
+        try {
+          if (sessionStorage.getItem('beej_welcome_seen_v1')) {
+            document.body.style.overflow = '';
+            clearInterval(observer);
+          }
+        } catch {
+          document.body.style.overflow = '';
+          clearInterval(observer);
+        }
+      }, 300);
+      return () => {
+        document.body.style.overflow = '';
+        clearInterval(observer);
+      };
+    }
+  }, []);
+
   return (
     <div className="min-h-screen flex flex-col bg-ivory text-ink">
       <WelcomeSplash />
