@@ -20,29 +20,31 @@ export function OurStoryPage() {
 
   return (
     <main className="bg-ivory texture-paper min-h-screen">
-      <section className="relative bg-forest text-ivory overflow-hidden">
-        <video
-          src="/videos/beej-story.mp4"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          aria-hidden="true"
-          className="absolute inset-0 w-full h-full object-cover object-center"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-forest-deep/90 via-forest-deep/75 to-forest-deep/50"
-        />
-        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 space-y-4">
+      <section className="bg-forest text-ivory py-14 sm:py-20">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <p className="eyebrow text-gold">Our Story</p>
           <h1 className="heading-hero font-serif text-ivory">
             {siteConfig.brand.tagline}
           </h1>
-          <p className="text-base sm:text-lg text-ivory/90 max-w-2xl leading-relaxed">
+          <p className="text-base sm:text-lg text-ivory/85 max-w-2xl leading-relaxed">
             As the seed, so the future. We connect Indian farming families directly to modern kitchens—protecting natural aroma, farmer dignity, and soil health.
           </p>
+        </div>
+      </section>
+
+      {/* Clear Full-Width Story Video (No Text Overlay) */}
+      <section className="bg-ivory pt-10 sm:pt-12">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="aspect-video w-full rounded-[16px] overflow-hidden border border-forest/15 shadow-card bg-forest-deep">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/v6n4C3n5m_s?rel=0&modestbranding=1"
+              title="Indian Spices Harvest & Farm-to-Kitchen Journey"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+              className="w-full h-full border-0"
+            />
+          </div>
         </div>
       </section>
 
