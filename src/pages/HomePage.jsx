@@ -153,8 +153,10 @@ export function HomePage() {
                   {HERO_SLIDES.map((slide, idx) => (
                     <picture
                       key={slide.src}
-                      className={`absolute inset-0 w-full h-full transition-opacity duration-500 ${
-                        idx === heroIdx ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
+                      className={`absolute inset-0 w-full h-full transition-all duration-1000 ease-in-out ${
+                        idx === heroIdx
+                          ? 'opacity-100 scale-100 z-10'
+                          : 'opacity-0 scale-[1.03] z-0 pointer-events-none'
                       }`}
                     >
                       <source srcSet={slide.src} type="image/webp" />
