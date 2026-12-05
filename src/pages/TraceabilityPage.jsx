@@ -37,28 +37,35 @@ export function TraceabilityPage() {
 
   return (
     <main className="bg-ivory texture-paper min-h-screen">
-      <section className="bg-forest text-ivory py-12 sm:py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div className="lg:col-span-7 space-y-3">
+      <section className="relative bg-forest text-ivory overflow-hidden">
+        {/* Full-width background product image */}
+        <picture className="absolute inset-0 w-full h-full">
+          <source srcSet="/optimized/1-39-51-pm.webp" type="image/webp" />
+          <img
+            src="/WhatsApp Image 2026-12-04 at 1.39.51 PM.jpeg"
+            alt="Beej Traceable Spices on natural jute cloth"
+            width={1254}
+            height={1254}
+            loading="eager"
+            fetchPriority="high"
+            className="w-full h-full object-cover object-center"
+          />
+        </picture>
+        {/* Dark forest gradient overlay for WCAG AA text contrast */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-r from-forest-deep/90 via-forest-deep/75 to-forest-deep/50"
+        />
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+          <div className="max-w-2xl space-y-3">
             <p className="eyebrow text-gold">Know Your Food</p>
             <h1 className="heading-hero font-serif text-ivory">
               From farm to kitchen, clearly traced.
             </h1>
-            <p className="text-sm sm:text-base text-ivory/85 max-w-2xl leading-relaxed">
+            <p className="text-sm sm:text-base text-ivory/90 leading-relaxed">
               Every eligible Beej pack carries a batch code linking harvest region, grower group, and Kota plant quality checks.
             </p>
-          </div>
-          <div className="lg:col-span-5">
-            <div className="max-w-xs sm:max-w-sm mx-auto">
-              <MediaFrame
-                src="/optimized/1-39-46-pm-2.webp"
-                fallbackSrc="/WhatsApp Image 2026-12-04 at 1.39.46 PM (2).jpeg"
-                alt="Beej Traceable Spices Kota Coriander Whole 100g kraft pouch"
-                aspect="aspect-square"
-                rounded="rounded-[16px]"
-                priority={true}
-              />
-            </div>
           </div>
         </div>
       </section>
