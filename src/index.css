@@ -139,7 +139,29 @@
   animation: sprout-pulse 1.1s ease-in-out infinite;
 }
 
+@keyframes trust-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-trust-marquee {
+  display: flex;
+  width: max-content;
+  animation: trust-marquee 26s linear infinite;
+}
+
+.animate-trust-marquee:hover {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .animate-trust-marquee {
+    animation: none;
+  }
   html {
     scroll-behavior: auto;
   }

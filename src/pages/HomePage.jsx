@@ -38,6 +38,33 @@ const MANUFACTURING_CAPABILITIES = [
   'Quality checks',
 ];
 
+const HERO_SLIDES = [
+  {
+    src: '/optimized/1-39-51-pm.webp',
+    fallback: '/WhatsApp Image 2026-12-04 at 1.39.51 PM.jpeg',
+    alt: 'Beej Natural Flax Seeds 200g jar on natural jute cloth',
+    label: 'Natural Flax Seeds • 200g',
+  },
+  {
+    src: '/optimized/1-39-46-pm-1.webp',
+    fallback: '/WhatsApp Image 2026-12-04 at 1.39.46 PM (1).jpeg',
+    alt: 'Beej Raw Chia Seeds 200g jar with glass bowl',
+    label: 'Raw Chia Seeds • 200g',
+  },
+  {
+    src: '/optimized/1-39-45-pm-3.webp',
+    fallback: '/WhatsApp Image 2026-12-04 at 1.39.45 PM (3).jpeg',
+    alt: 'Beej Raw Pumpkin Seeds 200g jar and ceramic bowl',
+    label: 'Raw Pumpkin Seeds • 200g',
+  },
+  {
+    src: '/optimized/1-39-52-pm-2.webp',
+    fallback: '/WhatsApp Image 2026-12-04 at 1.39.52 PM (2).jpeg',
+    alt: 'Beej Muskmelon Seeds 200g jar with brass bowl',
+    label: 'Muskmelon Seeds • 200g',
+  },
+];
+
 export function HomePage() {
   usePageSeo({
     title: 'BEEJ SPICES — Traceable Spices | Jaisa Beej, Waisa Bhavishya.',
@@ -46,9 +73,19 @@ export function HomePage() {
     path: '/',
   });
 
+  const [heroIdx, setHeroIdx] = useState(0);
   const [batchInput, setBatchInput] = useState('BJ-KOTA-2604');
   const [batchResult, setBatchResult] = useState(traceabilityData.demoBatches[0]);
   const [batchNotFound, setBatchNotFound] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (mq.matches) return;
+    const timer = setInterval(() => {
+      setHeroIdx((prev) => (prev + 1) % HERO_SLIDES.length);
+    }, 3500);
+    return () => clearInterval(timer);
+  }, []);
 
   const featuredProducts = useMemo(() => {
     const published = getPublishedProducts(productsData);
@@ -112,22 +149,42 @@ export function HomePage() {
 
             <div className="lg:col-span-6">
               <div className="relative max-w-md lg:max-w-lg mx-auto">
-                <MediaFrame
-                  src="/optimized/1-39-51-pm.webp"
-                  fallbackSrc="/WhatsApp Image 2026-12-04 at 1.39.51 PM.jpeg"
-                  alt="Beej Traceable Spices jar on natural jute cloth beside a wooden bowl"
-                  aspect="aspect-[4/5] sm:aspect-square"
-                  rounded="rounded-[16px]"
-                  priority={true}
-                  width={800}
-                  height={800}
-                  className="shadow-card-hover"
-                />
+                <div className="relative overflow-hidden rounded-[16px] border border-forest/10 bg-white shadow-card-hover aspect-[4/5] sm:aspect-square">
+                  {HERO_SLIDES.map((slide, idx) => (
+                    <picture
+                      key={slide.src}
+                      className={`absolute inset-0 w-full h-full transition-opacity duration-500 ${
+                        idx === heroIdx ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
+                      }`}
+                    >
+                      <source srcSet={slide.src} type="image/webp" />
+                      <img
+                        src={slide.fallback}
+                        alt={slide.alt}
+                        width={800}
+                        height={800}
+                        loading={idx === 0 ? 'eager' : 'lazy'}
+                        fetchPriority={idx === 0 ? 'high' : 'auto'}
+                        className="w-full h-full object-cover"
+                      />
+                    </picture>
+                  ))}
+                </div>
                 <div className="mt-3 flex items-center justify-between text-xs text-ink-muted px-1">
-                  <span>Real Beej Spices packaging • Arandkhera, Kota</span>
-                  <Link to="/traceability" className="font-semibold text-forest hover:underline">
-                    Trace a batch →
-                  </Link>
+                  <span>{HERO_SLIDES[heroIdx].label}</span>
+                  <div className="flex items-center gap-1.5" role="group" aria-label="Hero product slides">
+                    {HERO_SLIDES.map((s, idx) => (
+                      <button
+                        key={s.src}
+                        type="button"
+                        onClick={() => setHeroIdx(idx)}
+                        aria-label={`Show ${s.label}`}
+                        className={`h-2 rounded-full transition-all ${
+                          idx === heroIdx ? 'w-5 bg-forest' : 'w-2 bg-forest/25 hover:bg-forest/50'
+                        }`}
+                      />
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
@@ -135,23 +192,29 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 2. TRUST STRIP (Dark Green) */}
-      <section aria-label="Brand trust pillars" className="bg-forest text-ivory border-y border-gold/20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-            {[
-              { label: 'Farm Sourced', Icon: SeedIcon },
-              { label: 'Traceable', Icon: SproutIcon },
-              { label: 'Quality Tested', Icon: LeafIcon },
-              { label: 'Natural Goodness', Icon: GrainIcon },
-            ].map(({ label, Icon }) => (
-              <div key={label} className="flex items-center justify-center sm:justify-start gap-3 py-1">
-                <span className="w-9 h-9 rounded-full bg-ivory/10 border border-gold/30 flex items-center justify-center text-gold shrink-0">
-                  <Icon className="w-4 h-4" />
-                </span>
-                <span className="text-xs sm:text-sm font-semibold tracking-wide text-ivory">
-                  {label}
-                </span>
+      {/* 2. TRUST STRIP (Dark Green Animated Marquee) */}
+      <section aria-label="Brand trust pillars" className="bg-forest text-ivory border-y border-gold/20 overflow-hidden">
+        <div className="py-4">
+          <div className="animate-trust-marquee">
+            {[0, 1].map((dup) => (
+              <div key={dup} className="flex items-center gap-8 sm:gap-12 pr-8 sm:pr-12 shrink-0">
+                {[
+                  { label: 'Farm Sourced', Icon: SeedIcon },
+                  { label: 'Traceable', Icon: SproutIcon },
+                  { label: 'Quality Tested', Icon: LeafIcon },
+                  { label: 'Natural Goodness', Icon: GrainIcon },
+                  { label: 'Zero Added Colours', Icon: SeedIcon },
+                  { label: 'Processed in Kota', Icon: SproutIcon },
+                ].map(({ label, Icon }) => (
+                  <div key={`${dup}-${label}`} className="flex items-center gap-2.5 shrink-0">
+                    <span className="w-8 h-8 rounded-full bg-ivory/10 border border-gold/30 flex items-center justify-center text-gold shrink-0">
+                      <Icon className="w-4 h-4" />
+                    </span>
+                    <span className="text-xs sm:text-sm font-semibold tracking-wide text-ivory whitespace-nowrap">
+                      {label}
+                    </span>
+                  </div>
+                ))}
               </div>
             ))}
           </div>
