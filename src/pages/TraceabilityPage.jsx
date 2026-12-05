@@ -3,6 +3,7 @@ import { Search, CheckCircle2 } from 'lucide-react';
 import traceabilityData from '../data/traceability.json';
 import { usePageSeo, buildBreadcrumbSchema } from '../utils/seo';
 import { BotanicalIcon } from '../components/BotanicalIcons';
+import { MediaFrame } from '../components/MediaFrame';
 
 export function TraceabilityPage() {
   usePageSeo({
@@ -36,15 +37,29 @@ export function TraceabilityPage() {
 
   return (
     <main className="bg-ivory texture-paper min-h-screen">
-      <section className="bg-forest text-ivory py-14 sm:py-18">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3">
-          <p className="eyebrow text-gold">Know Your Food</p>
-          <h1 className="heading-hero font-serif text-ivory">
-            From farm to kitchen, clearly traced.
-          </h1>
-          <p className="text-sm sm:text-base text-ivory/85 max-w-2xl leading-relaxed">
-            Every eligible Beej pack carries a batch code linking harvest region, grower group, and Kota plant quality checks.
-          </p>
+      <section className="bg-forest text-ivory py-12 sm:py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="lg:col-span-7 space-y-3">
+            <p className="eyebrow text-gold">Know Your Food</p>
+            <h1 className="heading-hero font-serif text-ivory">
+              From farm to kitchen, clearly traced.
+            </h1>
+            <p className="text-sm sm:text-base text-ivory/85 max-w-2xl leading-relaxed">
+              Every eligible Beej pack carries a batch code linking harvest region, grower group, and Kota plant quality checks.
+            </p>
+          </div>
+          <div className="lg:col-span-5">
+            <div className="max-w-xs sm:max-w-sm mx-auto">
+              <MediaFrame
+                src="/optimized/1-39-46-pm-2.webp"
+                fallbackSrc="/WhatsApp Image 2026-12-04 at 1.39.46 PM (2).jpeg"
+                alt="Beej Traceable Spices Kota Coriander Whole 100g kraft pouch"
+                aspect="aspect-square"
+                rounded="rounded-[16px]"
+                priority={true}
+              />
+            </div>
+          </div>
         </div>
       </section>
 
